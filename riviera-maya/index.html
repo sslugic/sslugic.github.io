@@ -1,0 +1,1430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Day-by-day guide to our Dec 28 – Jan 9 family trip through Playa del Carmen, Bacalar, Tulum and Cancún.">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Riviera Maya Family Trip</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: sticky day-strip on top; below, an illustrated poster + route map on the left and the stop's tabbed details on the right. Three views: Journey, To-do, Tips. */
+:root{
+  --bg:#EEF5F5; --surface:#FFFFFF; --surface-2:#E3EFEF; --ink:#0D2A33; --muted:#587078; --line:#D3E2E3;
+  --accent:#0B8791; --accent-ink:#FFFFFF; --coral:#E85A3A; --sun:#E9A818; --good:#1D8A5B; --warn:#B86E00;
+  --c-playa:#E85A3A; --c-fly:#2E86DE; --c-drive:#D99A1E; --c-bacalar:#2457C5; --c-tulum:#1E8F5F; --c-cancun:#0B8791;
+  --shadow:0 1px 2px rgba(13,42,51,.06),0 8px 24px rgba(13,42,51,.08);
+  --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --f-body:"Figtree","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --r:16px; --on-c:#FFFFFF;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#08171C; --surface:#0F242B; --surface-2:#15313A; --ink:#E4F1F1; --muted:#90AAB0; --line:#1F3B44;
+  --accent:#3CC6C6; --accent-ink:#06262B; --coral:#FF7C5C; --sun:#FFC94A; --good:#4CC98E; --warn:#F2B04B;
+  --c-playa:#FF7C5C; --c-fly:#5AA8F0; --c-drive:#F2B54A; --c-bacalar:#6A93FF; --c-tulum:#4CC98E; --c-cancun:#3CC6C6;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35); --on-c:#06222A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#08171C; --surface:#0F242B; --surface-2:#15313A; --ink:#E4F1F1; --muted:#90AAB0; --line:#1F3B44;
+  --accent:#3CC6C6; --accent-ink:#06262B; --coral:#FF7C5C; --sun:#FFC94A; --good:#4CC98E; --warn:#F2B04B;
+  --c-playa:#FF7C5C; --c-fly:#5AA8F0; --c-drive:#F2B54A; --c-bacalar:#6A93FF; --c-tulum:#4CC98E; --c-cancun:#3CC6C6;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35); --on-c:#06222A; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+
+/* Top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding-block:10px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;line-height:1.1;margin-right:auto;min-width:0}
+.brand b{font-family:var(--f-display);font-weight:800;font-size:23.5px;letter-spacing:-.02em}
+.brand span{font-size:14px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.views{display:flex;gap:4px;background:var(--surface-2);padding:4px;border-radius:999px}
+.views button{border:0;background:transparent;padding:9px 16px;border-radius:999px;font-weight:600;font-size:16.5px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.views button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;font:700 14px var(--f-mono);padding:5px 9px;border-radius:999px;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.views .badge{background:var(--coral);color:var(--on-c);font-size:13px;border-radius:999px;padding:0 6px;line-height:17px}
+
+/* Hero strip */
+.hero{padding-block:18px 6px}
+.hero-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.hero h1{font-family:var(--f-display);font-weight:800;font-size:clamp(32px,5vw,52px);letter-spacing:-.035em;line-height:1;margin:0 0 12px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:15.5px;font-weight:600;white-space:nowrap}
+.chip svg{width:17px;height:17px;flex:none}
+.chip.count{background:var(--ink);color:var(--bg);border-color:transparent}
+.chip.count b{font-family:var(--f-mono);color:var(--sun)}
+
+/* Timeline */
+.tl{margin-top:16px;position:relative}
+.tl-track{display:grid;grid-template-columns:repeat(9,minmax(104px,1fr));gap:0;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px;scroll-snap-type:x proximity}
+.tl-track::-webkit-scrollbar{display:none}
+.tl-item{border:0;background:none;padding:8px 4px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;position:relative;scroll-snap-align:center;min-width:0}
+.tl-item::before{content:"";position:absolute;top:23px;left:0;right:0;height:3px;background:var(--line)}
+.tl-item:first-child::before{left:50%}.tl-item:last-child::before{right:50%}
+.tl-item.past::before{background:var(--accent)}
+.tl-dot{width:30px;height:30px;border-radius:50%;background:var(--surface);border:3px solid var(--dc);position:relative;z-index:1;display:grid;place-items:center;transition:transform .25s}
+.tl-dot svg{width:14px;height:14px;color:var(--dc)}
+.tl-item[aria-current="step"] .tl-dot{background:var(--dc);transform:scale(1.22);box-shadow:0 0 0 6px color-mix(in srgb,var(--dc) 22%,transparent)}
+.tl-item[aria-current="step"] .tl-dot svg{color:var(--on-c)}
+.tl-date{font-weight:700;font-size:15.5px;font-family:var(--f-mono)}
+.tl-name{font-size:14px;color:var(--muted);text-align:center;line-height:1.2}
+.tl-item[aria-current="step"] .tl-name{color:var(--ink);font-weight:600}
+.tl-item:hover .tl-dot{transform:scale(1.12)}
+
+/* Journey layout */
+.view{padding-block:8px 40px}
+.journey{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px;align-items:start}
+@media (max-width:900px){.journey{grid-template-columns:minmax(0,1fr)}}
+.left{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 74px)}
+@media (max-width:900px){.left{position:static}}
+
+.poster{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:5/3.4;max-width:100%;box-shadow:var(--shadow);isolation:isolate;background:#0D2A33}
+.poster svg.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.poster .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px 16px;color:#fff;background:linear-gradient(180deg,transparent,rgba(5,20,26,.78) 55%);z-index:2}
+.poster .kick{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.poster h2{font-family:var(--f-display);font-weight:800;font-size:clamp(26px,3.4vw,34px);line-height:1.05;letter-spacing:-.025em;margin:4px 0 6px;text-wrap:balance}
+.poster .sub{font-size:16px;opacity:.9}
+.poster .big{position:absolute;top:14px;left:18px;font-family:var(--f-display);font-weight:800;font-size:clamp(40px,7vw,66px);letter-spacing:-.04em;line-height:.9;color:#fff;text-shadow:0 2px 3px rgba(5,20,26,.35),0 4px 24px rgba(5,20,26,.45);z-index:2}
+.nav-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#0D2A33;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.2);transition:transform .15s}
+.nav-btn:hover{transform:translateY(-50%) scale(1.08)}
+.nav-btn:disabled{opacity:0;pointer-events:none}
+.nav-btn.prev{left:10px}.nav-btn.next{right:10px}
+.nav-btn svg{width:18px;height:18px}
+.step-pill{position:absolute;top:14px;right:14px;z-index:3;background:rgba(255,255,255,.9);color:#0D2A33;font:700 14px var(--f-mono);padding:5px 10px;border-radius:999px}
+
+.poster.swap .cap,.poster.swap .big{animation:rise .5s cubic-bezier(.2,.8,.2,1)}
+.poster.swap svg.scene{animation:fadein .6s ease}
+@keyframes rise{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fadein{from{opacity:.2;transform:scale(1.04)}to{opacity:1;transform:none}}
+
+/* Map card */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.map-card{padding:14px 14px 10px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;align-items:center}
+.map-card svg{width:100%;height:auto;display:block}
+.map-card h3{margin:0 0 6px;font:700 15.5px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.legs{display:flex;flex-direction:column;gap:6px;font-size:16px}
+.leg{display:flex;justify-content:space-between;gap:10px;padding:6px 8px;border-radius:10px}
+.leg.on{background:var(--surface-2);font-weight:600}
+.leg span:last-child{color:var(--muted);font-family:var(--f-mono);font-size:14px;white-space:nowrap}
+.pin{cursor:pointer}
+.pin circle.halo{transition:r .3s,opacity .3s}
+.route-base{fill:none;stroke:var(--line);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.route-live{fill:none;stroke:var(--coral);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 6;animation:march 1.2s linear infinite}
+@keyframes march{to{stroke-dashoffset:-24}}
+@media (max-width:420px){.map-card{grid-template-columns:110px minmax(0,1fr)}}
+
+/* Details */
+.details{padding:6px 0 0;min-width:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding:14px 16px 0}
+.tab{border:1px solid var(--line);background:var(--surface);padding:10px 16px;border-radius:999px;font-weight:600;font-size:16.5px;display:flex;align-items:center;gap:7px;transition:background .2s,color .2s,border-color .2s}
+.tab svg{width:18px;height:18px}
+.tab[aria-selected="true"]{background:var(--sc);border-color:var(--sc);color:var(--on-c)}
+.tab:hover:not([aria-selected="true"]){border-color:var(--sc)}
+.panel{padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel.swap{animation:rise .35s cubic-bezier(.2,.8,.2,1)}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.fact{background:var(--surface-2);border-radius:12px;padding:10px 12px;min-width:0}
+.fact.wide{grid-column:1/-1}
+.fact dt{font-size:13.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.fact dd{margin:0;font-size:17px;overflow-wrap:anywhere}
+.fact.hl{background:color-mix(in srgb,var(--sc) 14%,var(--surface));}
+
+.callout{border-radius:12px;padding:12px 14px;background:color-mix(in srgb,var(--sun) 16%,var(--surface));border:1px solid color-mix(in srgb,var(--sun) 40%,transparent);font-size:16.5px}
+.callout b{display:block;margin-bottom:2px}
+.note{font-size:15.5px;color:var(--muted)}
+
+.sortbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:15.5px;color:var(--muted)}
+.sortbar button{border:1px solid var(--line);background:var(--surface);padding:4px 10px;border-radius:999px;font-size:15px;font-weight:600}
+.sortbar button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.place{border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;transition:transform .2s,box-shadow .2s;background:var(--surface);min-width:0}
+.place:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.place h4{margin:0;font-family:var(--f-display);font-weight:700;font-size:20px;letter-spacing:-.01em;line-height:1.15}
+.place .tag{font-size:15.5px;color:var(--muted)}
+.rate{display:flex;align-items:center;gap:8px;font-size:15.5px}
+.stars{position:relative;width:76px;height:12px;flex:none;background:linear-gradient(90deg,var(--line) 0 0);-webkit-mask:var(--star-mask);mask:var(--star-mask)}
+.stars i{position:absolute;inset:0 auto 0 0;background:var(--sun)}
+.place .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}
+.dist{font:500 14px var(--f-mono);background:var(--surface-2);padding:3px 8px;border-radius:999px}
+
+.priced{display:flex;flex-direction:column;gap:8px}
+.pi{display:grid;grid-template-columns:136px minmax(0,1fr);gap:12px;padding:12px;border-radius:14px;border:1px solid var(--line);align-items:start}
+.pi .price{font:500 15px var(--f-mono);padding:6px 8px;border-radius:10px;background:var(--surface-2);text-align:center;line-height:1.25}
+.pi .price.free{background:color-mix(in srgb,var(--good) 16%,var(--surface));color:var(--good);font-weight:700}
+.pi h4{margin:0 0 2px;font-size:18.5px;font-weight:700}
+.pi p{margin:0;font-size:16px;color:var(--muted)}
+.pi .maplink{font-size:15px;font-weight:600;margin-top:4px;display:inline-block}
+@media (max-width:460px){.pi{grid-template-columns:minmax(0,1fr)}.pi .price{justify-self:start}}
+
+.options{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.opt{border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px;position:relative;min-width:0}
+.opt.rec{border:2px solid var(--sc);background:color-mix(in srgb,var(--sc) 7%,var(--surface))}
+.opt .rb{position:absolute;top:-10px;left:12px;background:var(--sc);color:var(--on-c);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px}
+.opt h4{margin:0;font-size:17.5px}
+.opt .amt{font:500 17.5px var(--f-mono);color:var(--ink)}
+.opt p{margin:0;font-size:15.5px;color:var(--muted)}
+
+.flight{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:18px;border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--c-fly) 16%,var(--surface)),var(--surface));border:1px solid var(--line)}
+.flight .ap{font-family:var(--f-display);font-weight:800;font-size:45px;letter-spacing:-.03em;line-height:1}
+.flight .ap small{display:block;font:600 14px var(--f-body);color:var(--muted);letter-spacing:0;margin-top:4px}
+.flight .tm{font:500 16.5px var(--f-mono);margin-top:6px}
+.flight .mid{display:flex;flex-direction:column;align-items:center;color:var(--c-fly);font-size:14px;font-weight:600;gap:4px}
+.flight .mid svg{width:90px;height:24px}
+.flight .r{text-align:right}
+.copyrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.copyrow button,.btn{border:1px solid var(--line);background:var(--surface);padding:6px 12px;border-radius:999px;font-size:15.5px;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.02em}
+.status.ok{background:color-mix(in srgb,var(--good) 16%,var(--surface));color:var(--good)}
+.status.todo{background:color-mix(in srgb,var(--warn) 16%,var(--surface));color:var(--warn)}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+
+.ticket{border-radius:16px;overflow:hidden;border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) 140px}
+.ticket .tmain{padding:16px;background:linear-gradient(135deg,#1A1240,#3A1F5C 60%,#7A2F6B);color:#fff}
+.ticket .tmain .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.8;font-weight:700}
+.ticket .tmain h4{font-family:var(--f-display);font-size:28.5px;margin:4px 0 4px;line-height:1.05;letter-spacing:-.02em}
+.ticket .tmain p{margin:0;font-size:16px;opacity:.9}
+.ticket .tside{padding:14px;background:var(--surface-2);border-left:2px dashed var(--line);display:flex;flex-direction:column;justify-content:center;gap:4px;text-align:center}
+.ticket .tside .n{font:500 30.5px var(--f-mono)}
+.ticket .tside small{color:var(--muted);font-size:14px}
+@media (max-width:460px){.ticket{grid-template-columns:minmax(0,1fr)}.ticket .tside{border-left:0;border-top:2px dashed var(--line)}}
+
+.rules{display:flex;flex-wrap:wrap;gap:6px}
+.rules span{font-size:15px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--surface-2)}
+
+/* To-do view */
+.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.sec-h{font-family:var(--f-display);font-weight:800;font-size:28.5px;letter-spacing:-.02em;margin:6px 0 12px;display:flex;align-items:center;gap:10px}
+.sec-h small{font:600 15.5px var(--f-body);color:var(--muted);letter-spacing:0}
+.progress{height:8px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--good));transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.todo{display:flex;flex-direction:column;gap:10px}
+.task{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;padding:14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:opacity .3s}
+.task input{appearance:none;width:24px;height:24px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;margin:2px 0 0;cursor:pointer;transition:background .2s,border-color .2s}
+.task input:checked{background:var(--good);border-color:var(--good)}
+.task input:checked::after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
+.task h4{margin:0;font-size:18.5px}
+.task p{margin:2px 0 0;font-size:16px;color:var(--muted)}
+.task.done{opacity:.6}.task.done h4{text-decoration:line-through}
+.task .amt{font:500 16.5px var(--f-mono);white-space:nowrap}
+.task .go{font-size:15px;font-weight:600;border:0;background:none;color:var(--accent);padding:0;margin-top:6px}
+.booked{display:flex;flex-direction:column;gap:8px}
+.bk{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
+.bk .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--surface-2);flex:none}
+.bk .ic svg{width:18px;height:18px}
+.bk div{min-width:0}
+.bk b{display:block;font-size:16.5px}
+.bk span{font-size:15px;color:var(--muted)}
+.bk .status{margin-left:auto}
+
+/* Tips view */
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.tip{padding:14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);display:flex;gap:12px}
+.tip .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--tc);color:var(--on-c)}
+.tip .ic svg{width:20px;height:20px}
+.tip h4{margin:0 0 3px;font-size:17.5px}
+.tip p{margin:0;font-size:16px;color:var(--muted)}
+.conv{padding:16px;display:flex;flex-direction:column;gap:12px}
+.conv-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:end}
+.conv label{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+.conv input{width:100%;font:500 26px var(--f-mono);padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink)}
+.conv .swapic{padding:12px 4px;color:var(--muted)}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+.presets button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 10px;font-size:15px;font-weight:600}
+.rate{font-size:15.5px}
+.rate input{font-size:16.5px;width:86px;padding:4px 8px;display:inline-block}
+
+.footer-note{font-size:15px;color:var(--muted);margin-top:24px;max-width:70ch}
+
+.linkchip{cursor:pointer;font:inherit;font-size:15.5px;font-weight:600;color:var(--ink)}
+.linkchip:hover{border-color:var(--accent)}
+.tl-cost{font:500 12.5px var(--f-mono);color:var(--muted);text-align:center;line-height:1.25;letter-spacing:-.02em}
+.tl-item[aria-current="step"] .tl-cost{color:var(--ink)}
+.poster .costs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.poster .costs span{font:500 14px var(--f-mono);padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(4px)}
+.poster .costs span.k-paid{background:rgba(64,200,140,.35)}
+.poster .costs span.k-due{background:rgba(255,170,60,.38)}
+.mini{border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:13.5px;font-weight:600;padding:2px 8px;margin-left:6px;vertical-align:1px}
+.days{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.day{display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;cursor:pointer;border-radius:12px;padding:0 8px 0 0}
+.day:hover .day-body{background:var(--surface-2)}
+.day-rail{position:relative;display:flex;justify-content:center}
+.day-rail::before{content:"";position:absolute;top:0;bottom:0;width:2px;background:var(--line)}
+.day:first-child .day-rail::before{top:14px}.day:last-child .day-rail::before{bottom:calc(100% - 14px)}
+.day-rail i{position:relative;margin-top:9px;width:12px;height:12px;border-radius:50%;background:var(--dc);box-shadow:0 0 0 3px var(--bg)}
+.day.free .day-rail i{background:var(--bg);border:2px dashed var(--dc)}
+.day-body{padding:6px 10px 10px;border-radius:12px;transition:background .2s;min-width:0}
+.day-top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.day-top b{font-size:16.5px}.day-top span{font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.day-body p{margin:2px 0 0;font-size:16px;color:var(--muted)}
+.free-tag{font-size:13px;font-weight:700;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--sun) 22%,var(--surface));color:var(--ink)}
+.bcol{display:flex;flex-direction:column;gap:14px}
+.bhero{padding:20px}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.btotal{font-size:clamp(42px,7vw,60px);font-weight:500;letter-spacing:-.04em;line-height:1.05;margin:4px 0 14px}
+.bstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.bstats div{min-width:0}.bstats small{display:block;font-size:13.5px;color:var(--muted);font-weight:600}
+.bstats b{font:500 17.5px var(--f-mono)}
+@media (max-width:520px){.bstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bbar{display:flex;height:14px;border-radius:999px;overflow:hidden;background:var(--surface-2);gap:2px}
+.bbar i{display:block;height:100%;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1),opacity .2s}
+.bbar.dim i:not(.on){opacity:.25}
+.blegend{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.blegend button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 10px;font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.blegend button[aria-pressed="true"]{border-color:var(--ink);background:var(--surface-2)}
+.blegend button i{width:9px;height:9px;border-radius:50%;background:var(--kc)}
+.blegend button span{font-family:var(--f-mono);font-weight:500;color:var(--muted)}
+.bnext{padding:16px;display:flex;gap:14px;align-items:center}
+.bnext .ring{width:64px;height:64px;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--warn) var(--pct),var(--surface-2) 0);position:relative}
+.bnext .ring::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--surface)}
+.bnext .ring b{position:relative;z-index:1;font:500 20px var(--f-mono);line-height:1;text-align:center}
+.bnext .ring b small{display:block;font:600 10.5px var(--f-body);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.bnext h4{margin:0 0 2px;font-size:17.5px}.bnext p{margin:0;font-size:16px;color:var(--muted)}
+.bitems{display:flex;flex-direction:column;gap:8px}
+.bi{display:grid;grid-template-columns:6px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px 12px 0;border-radius:14px;background:var(--surface);border:1px solid var(--line);cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:left;width:100%;overflow:hidden}
+.bi:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.bi .stripe{align-self:stretch;background:var(--kc)}
+.bi h4{margin:0;font-size:17px}.bi p{margin:2px 0 0;font-size:15px;color:var(--muted);overflow-wrap:anywhere}
+.bi .amt{font:500 17.5px var(--f-mono);text-align:right;white-space:nowrap}
+.bi .amt small{display:block;font:700 12.5px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--kc)}
+.bi.hide{display:none}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span>Playa · Bacalar · Tulum · Cancún</span><b>Riviera Maya</b></div>
+    <nav class="views" role="tablist" data-i18n-aria="Sections" aria-label="Sections">
+      <button role="tab" data-view="journey" aria-selected="true"><span data-i18n>Journey</span></button>
+      <button role="tab" data-view="plan" aria-selected="false"><span data-i18n>Plan</span> <span class="badge" id="todoBadge">3</span></button>
+      <button role="tab" data-view="budget" aria-selected="false"><span data-i18n>Budget</span></button>
+      <button role="tab" data-view="tips" aria-selected="false"><span data-i18n>Tips</span></button>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Idioma"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="es" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1>Riviera Maya, <em data-i18n>Dec 28 – Jan 9</em></h1>
+    <div class="hero-row">
+      <span class="chip count" id="countdown">Crew lands in <b>–</b> days</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><circle cx="18" cy="10" r="2.5"/><path d="M16 15.5c3 0 6 1.5 6 4.5"/></svg><span data-i18n>6 adults + 1 child</span></span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15l18-6-3 6H3z"/><path d="M8 13l3-7h2l-1 5"/></svg><span class="mono">FLL→CUN</span> <span data-i18n>Jan 3</span> · 10:25</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15L3 9l3 6h15z"/><path d="M16 13l-3-7h-2l1 5"/></svg><span class="mono">CUN→FLL</span> <span data-i18n>Jan 9</span> · 15:05</span>
+      <button class="chip linkchip" data-goto="budget"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg><span data-i18n>Budget</span> · <span class="mono" id="chipTotal">$2,602.01</span></button>
+    </div>
+    <div class="tl" data-i18n-aria="Trip timeline" aria-label="Trip timeline">
+      <div class="tl-track" id="timeline"></div>
+    </div>
+  </section>
+
+  <section class="view wrap" id="view-journey">
+    <div class="journey">
+      <div class="left">
+        <div class="poster" id="poster">
+          <div id="sceneHost"></div>
+          <div class="big" id="bigName"></div>
+          <span class="step-pill" id="stepPill"></span>
+          <button class="nav-btn prev" id="prevBtn" data-i18n-aria="Previous stop" aria-label="Previous stop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="nav-btn next" id="nextBtn" data-i18n-aria="Next stop" aria-label="Next stop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+          <div class="cap"><div class="kick" id="kick"></div><h2 id="title"></h2><div class="sub" id="sub"></div><div class="costs" id="costs"></div></div>
+        </div>
+        <div class="card map-card">
+          <svg viewBox="0 0 400 560" id="map" role="img" data-i18n-aria="Route map of the Riviera Maya" aria-label="Route map of the Riviera Maya"></svg>
+          <div><h3 data-i18n>The route</h3><div class="legs" id="legs"></div></div>
+        </div>
+      </div>
+      <div class="card details" id="details">
+        <div class="tabs" role="tablist" id="tabs"></div>
+        <div class="panel" id="panel" role="tabpanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view wrap" id="view-plan" hidden>
+    <div class="grid2">
+      <div>
+        <h2 class="sec-h"><span data-i18n>Still to book</span> <small id="todoCount"></small></h2>
+        <div class="progress"><i id="todoBar"></i></div>
+        <div class="todo" id="todoList"></div>
+        <h2 class="sec-h" style="margin-top:26px" data-i18n>Payments due</h2>
+        <div class="todo" id="payList"></div>
+        <h2 class="sec-h" style="margin-top:26px" data-i18n>To decide or confirm</h2>
+        <div class="todo" id="askList"></div>
+      </div>
+      <div>
+        <h2 class="sec-h" data-i18n>Day by day</h2>
+        <ol class="days" id="dayList"></ol>
+        <h2 class="sec-h" style="margin-top:26px" data-i18n>Locked in</h2>
+        <div class="booked" id="bookedList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view wrap" id="view-budget" hidden>
+    <div class="grid2">
+      <div class="bcol">
+        <div class="card bhero">
+          <div class="eyebrow" data-i18n>Grand total</div>
+          <div class="btotal mono" id="bTotal"></div>
+          <div class="bstats" id="bStats"></div>
+          <div class="bbar" id="bBar" role="img"></div>
+          <div class="blegend" id="bLegend"></div>
+        </div>
+        <div class="card bnext" id="bNext"></div>
+      </div>
+      <div>
+        <h2 class="sec-h"><span data-i18n>Line items</span> <small id="bFilterNote"></small></h2>
+        <div class="bitems" id="bItems"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view wrap" id="view-tips" hidden>
+    <div class="grid2">
+      <div>
+        <h2 class="sec-h" data-i18n>Family notes</h2>
+        <div class="tips" id="tipList"></div>
+      </div>
+      <div>
+        <h2 class="sec-h" data-i18n>Pesos ↔ dollars</h2>
+        <div class="card conv">
+          <div class="conv-row">
+            <div><label for="mxn" data-i18n>Pesos (MXN)</label><input id="mxn" type="number" inputmode="decimal" value="265"></div>
+            <div class="swapic" aria-hidden="true">⇄</div>
+            <div><label for="usd" data-i18n>Dollars (USD)</label><input id="usd" type="number" inputmode="decimal"></div>
+          </div>
+          <div class="presets" id="presets"></div>
+          <div class="rate"><span data-i18n>Rate:</span> 1 USD = <input id="rate" type="number" step="0.01" value="18.50" class="mono"> MXN <span class="note" data-i18n>· set today's rate</span></div>
+        </div>
+        <p class="footer-note" data-i18n>Prices were read from each business's own page on Nov 28, 2026. Hours and fees change, so check before going. Maps here are sketches, not for navigation.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+window.ES_DICT = {
+/* static */
+"Riviera Maya Family Trip":"Viaje familiar a la Riviera Maya",
+"Sections":"Secciones","Journey":"Ruta","To-do":"Pendientes","Tips":"Consejos",
+"Dec 28 – Jan 9":"28 dic – 9 ene","6 adults + 1 child":"6 adultos + 1 niño",
+"Trip timeline":"Línea del viaje","Previous stop":"Parada anterior","Next stop":"Siguiente parada",
+"Route map of the Riviera Maya":"Mapa de la ruta por la Riviera Maya","The route":"La ruta",
+"Still to book":"Por reservar","Questions to confirm":"Preguntas por confirmar","Locked in":"Ya reservado",
+"Family notes":"Notas para la familia","Pesos ↔ dollars":"Pesos ↔ dólares","Pesos (MXN)":"Pesos (MXN)","Dollars (USD)":"Dólares (USD)",
+"Rate:":"Tipo de cambio:","· set today's rate":"· pon el tipo de cambio de hoy",
+"Prices were read from each business's own page on Nov 28, 2026. Hours and fees change, so check before going. Maps here are sketches, not for navigation.":"Los precios se tomaron de la página de cada negocio el 28 de noviembre de 2026. Horarios y tarifas cambian, así que confirma antes de ir. Los mapas son bocetos, no sirven para navegar.",
+"Caribbean Sea":"Mar Caribe","Go to {x}":"Ir a {x}",
+"Crew lands in <b>{a}</b> days · Slaven in <b>{b}</b>":"El grupo llega en <b>{a}</b> días · Slaven en <b>{b}</b>",
+"Crew is in Playa · Slaven lands in <b>{b}</b> days":"El grupo ya está en Playa · Slaven llega en <b>{b}</b> días",
+"<b>On the trip</b> · enjoy":"<b>De viaje</b> · ¡a disfrutar!","Trip complete":"Viaje terminado",
+/* ui */
+"Sort":"Ordenar","Top rated":"Mejor calificados","Closest":"Más cercanos","Map":"Mapa","Open in Maps":"Abrir en Maps",
+"Recommended":"Recomendado","Traveler":"Viajero","Slaven, flying alone":"Slaven, viaja solo","Status":"Estado","Booked":"Reservado",
+"Itinerary":"Itinerario","Copy":"Copiar","Copied":"Copiado","Not booked yet":"Aún sin reservar","Not bought yet":"Aún sin comprar",
+"See details →":"Ver detalles →","{n} of {m} done":"{n} de {m} listos","TBD":"Por definir",
+"Wed, Jan 6, 2027 · 18+":"Mié 6 ene 2027 · 18+","Black Coffee, Zamna’s 10th anniversary":"Black Coffee, 10.º aniversario de Zamna",
+"General admission, Early Bird: $120 + 15% + $6":"Entrada general, Early Bird: $120 + 15% + $6","5 tickets":"5 boletos","$144 each":"$144 c/u",
+/* tabs */
+"Stay":"Alojamiento","Food":"Comida","Beach & water":"Playa y agua","Rentals":"Rentas","Deals":"Ofertas","Getting there":"Cómo llegar","Flight":"Vuelo","Black Coffee":"Black Coffee",
+/* timeline + poster */
+"Dec 28":"28 dic","Jan 3":"3 ene","Jan 4":"4 ene","Jan 4–6":"4–6 ene","Jan 6":"6 ene","Jan 6–8":"6–8 ene","Jan 8":"8 ene","Jan 9":"9 ene",
+"Crew arrives":"Llega el grupo","Slaven lands":"Aterriza Slaven","Playa":"Playa","Drive south":"Rumbo al sur","Bacalar":"Bacalar","Drive north":"Rumbo al norte","Tulum + Black Coffee":"Tulum + Black Coffee","To Cancún":"A Cancún","Fly home":"Vuelta a casa",
+"Tulum":"Tulum","Cancún":"Cancún",
+"Mon, Dec 28":"Lun 28 dic","Sun, Jan 3":"Dom 3 ene","Sun, Jan 3 → Mon, Jan 4":"Dom 3 ene → lun 4 ene","Mon, Jan 4":"Lun 4 ene","Mon, Jan 4 → Wed, Jan 6":"Lun 4 ene → mié 6 ene","Wed, Jan 6":"Mié 6 ene","Wed, Jan 6 → Fri, Jan 8":"Mié 6 ene → vie 8 ene","Fri, Jan 8":"Vie 8 ene","Sat, Jan 9":"Sáb 9 ene",
+"The crew arrives in Playa del Carmen":"El grupo llega a Playa del Carmen",
+"Check-in from 3:00 PM · Real del Sol, Flamboyan 219":"Entrada desde las 3:00 PM · Real del Sol, Flamboyan 219",
+"Slaven lands in Cancún, then Happy Shuttle":"Slaven aterriza en Cancún y sigue en Happy Shuttle",
+"FLL 10:25 AM → CUN 12:25 PM · flying alone · transfer not booked yet":"FLL 10:25 AM → CUN 12:25 PM · viaja solo · traslado aún sin reservar",
+"Playa del Carmen, Slaven joins the crew":"Playa del Carmen, Slaven se une al grupo",
+"At the house about 2:30–3:45 PM":"En la casa hacia las 2:30–3:45 PM",
+"Drive Playa del Carmen to Bacalar":"En auto de Playa del Carmen a Bacalar",
+"Checkout by 1:00 PM · about 3.5–4 hours in the crew’s rental car":"Salida antes de la 1:00 PM · unas 3.5–4 horas en el auto rentado del grupo",
+"Casa Maco, Bacalar":"Casa Maco, Bacalar",
+"Lagoon of seven colors · Avenida 13 · sleeps 8":"Laguna de los siete colores · Avenida 13 · para 8 personas",
+"Drive Bacalar to Tulum":"En auto de Bacalar a Tulum",
+"About 2.5 hours in the crew’s rental car · check-in 4:00 PM":"Unas 2.5 horas en el auto rentado del grupo · entrada 4:00 PM",
+"Tulum, with Black Coffee at Zamna":"Tulum, con Black Coffee en Zamna",
+"Check-in 4:00 PM · doors 10:00 PM · 18+":"Entrada 4:00 PM · apertura 10:00 PM · 18+",
+"Drive Tulum to a Cancún airport hotel":"En auto de Tulum a un hotel junto al aeropuerto de Cancún",
+"Checkout by 11:00 AM · about 1 h 45 min to 2 h 15 min":"Salida antes de las 11:00 AM · de 1 h 45 min a 2 h 15 min",
+"Slaven flies Cancún to Fort Lauderdale":"Slaven vuela de Cancún a Fort Lauderdale",
+"Leave the hotel about 10:30–11:00 AM · flight 3:05–4:53 PM":"Salir del hotel hacia las 10:30–11:00 AM · vuelo 3:05–4:53 PM",
+/* flight */
+"Fort Lauderdale":"Fort Lauderdale","Sun, Jan 3 · 10:25 AM":"Dom 3 ene · 10:25 AM","Sat, Jan 9 · 3:05 PM":"Sáb 9 ene · 3:05 PM",
+"Leave hotel":"Salir del hotel","About 10:30–11:00 AM":"Hacia las 10:30–11:00 AM",
+/* fact keys */
+"When":"Cuándo","Route":"Ruta","Passengers":"Pasajeros","Time":"Tiempo","At the airport":"En el aeropuerto","Address":"Dirección",
+"Check-in":"Entrada","Checkout":"Salida","Home":"Vivienda","This group":"Este grupo","Host":"Anfitrión","Rating":"Calificación","Lagoon":"Laguna",
+"Distance":"Distancia","Drive time":"Tiempo de manejo","How":"Cómo","Arrive":"Llegada","Venue":"Lugar","Doors":"Apertura","Gates close":"Cierre de acceso",
+"Age":"Edad","VIP":"VIP","From Playa":"Desde Playa","Tickets":"Boletos","Tonight":"Esta noche","From the airport":"Desde el aeropuerto","Leave":"Salir",
+"Included":"Incluye","Prices":"Precios","Backup":"Alternativa","Next":"Después","Good to know":"Para saber",
+/* transfer */
+"Sun, Jan 3, after Slaven’s 12:25 PM landing":"Dom 3 ene, después de que Slaven aterrice a las 12:25 PM",
+"Cancún airport → Flamboyan 219, Real del Sol, Playa del Carmen":"Aeropuerto de Cancún → Flamboyan 219, Real del Sol, Playa del Carmen",
+"Slaven, 1 person":"Slaven, 1 persona",
+"About 50–65 min by private car; at the house about 2:30–3:45 PM":"Unos 50–65 min en auto privado; en la casa hacia las 2:30–3:45 PM",
+"Confirm your terminal. Walk past timeshare and tour sellers and go only to the driver or greeter named on your voucher.":"Confirma tu terminal. Pasa de largo a los vendedores de tiempo compartido y tours, y ve solo con el chofer o la persona que indica tu voucher.",
+"Happy Shuttle":"Happy Shuttle","Private, door-to-door, flight tracking. Prepaid. Taxes included.":"Privado, puerta a puerta, con seguimiento del vuelo. Prepagado. Impuestos incluidos.",
+"USA Transfers":"USA Transfers","Includes 16% tax ($77.59 before tax). Private. Pay cash to the driver on arrival.":"Incluye 16% de impuesto ($77.59 sin impuesto). Privado. Se paga en efectivo al chofer al llegar.",
+"Canada Luxury Transfers":"Canada Luxury Transfers","About $85 USD, confirm the day’s rate. Private. Cash, PayPal or card.":"Unos $85 USD, confirma el tipo de cambio del día. Privado. Efectivo, PayPal o tarjeta.",
+"Canada Transfers":"Canada Transfers","Taxes included. Private. Same rate as the 4–7 tier. Prepaid.":"Impuestos incluidos. Privado. Misma tarifa que el rango de 4–7. Prepagado.",
+"Playa del Carmen Shuttle":"Playa del Carmen Shuttle","from $36 pp":"desde $36 p/p",
+"Shared van, hourly 10 AM–10 PM. Confirm it drops at Flamboyan 219 and expect other stops.":"Van compartida, cada hora de 10 AM a 10 PM. Confirma que te deje en Flamboyan 219 y cuenta con otras paradas.",
+"ADO bus + taxi":"Autobús ADO + taxi",
+"From Terminals 2, 3 or 4 to the Playa ADO station, 1 h 10 – 1 h 50 min, then a short taxi to Real del Sol. One page showed MXN 280.":"De las Terminales 2, 3 o 4 a la estación ADO de Playa, 1 h 10 – 1 h 50 min, y luego un taxi corto a Real del Sol. Una página mostraba MXN 280.",
+"Private rates are per vehicle for the 1–3 passenger tier. Happy Shuttle is the pick: prepaid, door-to-door to a gated house, taxes included. USA Transfers is $1 less if paying cash works for you.":"Las tarifas privadas son por vehículo para 1–3 pasajeros. Happy Shuttle es la mejor opción: prepagado, puerta a puerta hasta una casa en privada, impuestos incluidos. USA Transfers cuesta $1 menos si te sirve pagar en efectivo.",
+/* playa stay */
+"Mon, Dec 28 · 3:00 PM":"Lun 28 dic · 3:00 PM","Mon, Jan 4 · 1:00 PM":"Lun 4 ene · 1:00 PM",
+"Entire home for 6 guests · 2 bedrooms · 3 beds · 2.5 baths":"Casa completa para 6 huéspedes · 2 recámaras · 3 camas · 2.5 baños",
+"6 adults + 1 child. The listing is for 6, so confirm with the host that all 7 can stay":"6 adultos + 1 niño. El anuncio es para 6, así que confirma con el anfitrión que pueden quedarse los 7",
+"Ismael, hosting 2 years":"Ismael, anfitrión desde hace 2 años","★ 4.33 from 3 reviews":"★ 4.33 de 3 reseñas",
+"Gated, 24/7 security. Electronic gate keys come after booking. A/C downstairs and in bedrooms, covered garage, washer and kitchen. Highlights say private pool but the description lists community pools, so confirm which.":"Privada con seguridad 24/7. Las llaves electrónicas del acceso llegan después de reservar. A/C en planta baja y recámaras, cochera techada, lavadora y cocina. Los destacados dicen alberca privada pero la descripción menciona albercas comunitarias, así que confirma cuál es.",
+/* playa food */
+"5th Ave · Mexican, big breakfast":"5ª Avenida · mexicana, desayunos abundantes","Mexican-Caribbean":"Mexicana-caribeña","5th Ave":"5ª Avenida",
+"Italian, pizza":"Italiana, pizza","Indian · open 4–10 PM":"India · abre de 4 a 10 PM","Mexican, brunch":"Mexicana, brunch","Mexican, priciest tier":"Mexicana, la más cara",
+"Ratings from Tripadvisor (TA) or a web places index, Nov 28, 2026. Distances are straight-line from Real del Sol.":"Calificaciones de Tripadvisor (TA) o de un índice web de lugares, 28 nov 2026. Distancias en línea recta desde Real del Sol.",
+/* playa beach */
+"Free":"Gratis","Ferry":"Ferry",
+"Best for little kids: a shallow cenote stream beside the sea. Showers, toilets, a food truck and a playground. Watch the stream’s current.":"La mejor para niños pequeños: un arroyo de cenote poco profundo junto al mar. Regaderas, baños, food truck y juegos infantiles. Cuidado con la corriente del arroyo.",
+"Quiet and sandy. Showers and toilets about 9 AM–5 PM, no vendors. Free palapas go early.":"Tranquila y de arena. Regaderas y baños de 9 AM a 5 PM aprox., sin vendedores. Las palapas gratis se ocupan temprano.",
+"Lively, deep sand, calm water. A beach club behind it rents sunbeds and has a kids’ pool.":"Animada, mucha arena, agua tranquila. Un club de playa detrás renta camastros y tiene alberca para niños.",
+"Ferry terminal to Cozumel":"Terminal del ferry a Cozumel","See Rentals for Winjet and Ultramar fares.":"Consulta Rentas para las tarifas de Winjet y Ultramar.",
+"Public beaches in Playa are free; you only pay for sunbeds, umbrellas or a beach club. Sargassum season is roughly April to August, so Dec–Jan is outside it.":"Las playas públicas de Playa son gratis; solo pagas camastros, sombrillas o un club de playa. La temporada de sargazo va más o menos de abril a agosto, así que dic–ene queda fuera.",
+/* playa rentals */
+"Winjet ferry to Cozumel":"Ferry Winjet a Cozumel",
+"Adult one way MXN 320 at the ticket office, 272 on the web; child MXN 240. Boats every 1–2 hours, 8 AM–10 PM, plus a MXN 23 sanitation fee leaving Playa.":"Adulto sencillo MXN 320 en taquilla, 272 en la web; niño MXN 240. Salidas cada 1–2 horas, de 8 AM a 10 PM, más una cuota de saneamiento de MXN 23 al salir de Playa.",
+"Ultramar ferry to Cozumel":"Ferry Ultramar a Cozumel",
+"Premium Plus adult MXN 420, child 357 one way. First boat 9 AM, last from Playa 9 PM. Child fare covers ages 1 to 1.20 m.":"Premium Plus adulto MXN 420, niño 357 sencillo. Primer barco 9 AM, último desde Playa 9 PM. La tarifa infantil cubre de 1 año hasta 1.20 m.",
+"Day passes":"Pases por día","Biciplaya shared bikes":"Bicis compartidas Biciplaya",
+"Bike passes by the day, 3 days or 7 days. Check the site for current prices.":"Pases de bici por día, 3 días o 7 días. Revisa el sitio para precios actuales.",
+"from MXN 300":"desde MXN 300","PlayaWheels":"PlayaWheels",
+"E-bikes from MXN 350 a day, e-scooters 300, scooters 450, ATVs 900. Free delivery and pick-up.":"Bicis eléctricas desde MXN 350 al día, patines eléctricos 300, motonetas 450, cuatrimotos 900. Entrega y recolección gratis.",
+"Ask":"Preguntar","America Car Rental":"America Car Rental",
+"Cars and vans in Playa. A 7-person group likely wants a van for the Tulum and Bacalar legs.":"Autos y camionetas en Playa. Para 7 personas conviene una van para los tramos a Tulum y Bacalar.",
+"In park":"En el parque","Xcaret snorkel gear":"Equipo de snorkel en Xcaret",
+"Only inside the park. No standalone snorkel-gear rental shop was verified.":"Solo dentro del parque. No se verificó ninguna tienda independiente de renta de snorkel.",
+"Golf-cart rentals were not verified for Playa. Ferry timetables and fares differ between sources, so confirm on the operator’s site before buying.":"No se verificó renta de carritos de golf en Playa. Horarios y tarifas del ferry varían según la fuente, así que confirma en el sitio del operador antes de comprar.",
+/* playa deals */
+"15% off":"15% menos","Winjet web fare":"Tarifa web de Winjet","Adult one way is MXN 272 online against MXN 320 at the window.":"El adulto sencillo cuesta MXN 272 en línea contra MXN 320 en taquilla.",
+"All public beaches":"Todas las playas públicas","No entry fee at Punta Esmeralda, Playa 88 or Mamitas.":"Sin cuota de entrada en Punta Esmeralda, Playa 88 o Mamitas.",
+"Residents":"Residentes","Quintana Roo resident ferry plans":"Tarifas de ferry para residentes de Quintana Roo",
+"MXN 190 adult one way with ID. Only for residents, so likely not for you.":"MXN 190 adulto sencillo con identificación. Solo para residentes, así que probablemente no aplica.",
+"No coupon codes or park promotions were verified for these dates. Xcaret and Xplor sit 10–11 km from the house; check their sites for current prices.":"No se verificaron cupones ni promociones de parques para estas fechas. Xcaret y Xplor están a 10–11 km de la casa; revisa sus sitios para precios actuales.",
+/* bacalar stay */
+"Mon, Jan 4":"Lun 4 ene","Wed, Jan 6":"Mié 6 ene",
+"Entire home, 8 guests · 3 bedrooms · 5 beds · 2.5 baths":"Casa completa, 8 huéspedes · 3 recámaras · 5 camas · 2.5 baños",
+"6 adults + 1 child; the listing sleeps 8":"6 adultos + 1 niño; el anuncio es para 8","Karla, hosting 6 years":"Karla, anfitriona desde hace 6 años",
+"★ 4.69 from 90 reviews":"★ 4.69 de 90 reseñas","About 4 blocks, a 10-minute walk to the lagoon and the fort":"Unas 4 cuadras, 10 minutos a pie a la laguna y al fuerte",
+"Shared pool, private patio with garden, kitchen, wifi, free parking. The listing shows no smoke alarm and no carbon monoxide alarm.":"Alberca compartida, patio privado con jardín, cocina, wifi, estacionamiento gratis. El anuncio indica que no hay detector de humo ni de monóxido de carbono.",
+/* bacalar food */
+"Beachfront terrace, ceviche":"Terraza frente al agua, ceviche","Near the fort":"Cerca del fuerte","Closed Wednesdays":"Cierra los miércoles","Mexican":"Mexicana","Seafood":"Mariscos","in town":"en el centro",
+"Distances are straight-line from the Avenida 13 pin. Cash is handy at smaller places.":"Distancias en línea recta desde Avenida 13. Conviene llevar efectivo para los lugares pequeños.",
+/* bacalar beach */
+"Town swimming spot: shallow sandy water (0.5–1.5 m), docks, swings and kayaks. Two 2026 guides disagree on the fee, so confirm at the gate. Cash only. About 10 AM–6:30 PM.":"Balneario del pueblo: agua poco profunda con arena (0.5–1.5 m), muelles, columpios y kayaks. Dos guías de 2026 no coinciden en la cuota, así que confirma en la entrada. Solo efectivo. Aprox. 10 AM–6:30 PM.",
+"El Aserradero public access":"Acceso público El Aserradero",
+"Free public access on the Costera at Calle 14, open about 6 AM–6 PM. Good for sunrise.":"Acceso público gratis en la Costera y Calle 14, abierto aprox. de 6 AM a 6 PM. Ideal para el amanecer.",
+"Public dock at Calle 18":"Muelle público de la Calle 18","A simple public access off the Costera.":"Un acceso público sencillo junto a la Costera.",
+"Deep (about 90 m) cenote on the highway. Life jackets MXN 50, open 10 AM–6 PM daily, no alcohol, please skip sunscreen.":"Cenote profundo (unos 90 m) junto a la carretera. Chalecos MXN 50, abre diario de 10 AM a 6 PM, sin alcohol, por favor sin bloqueador.",
+"Adult MXN 200, child 2–10 MXN 150, open 10 AM–6 PM. Float down a channel; life jacket included.":"Adulto MXN 200, niño de 2–10 MXN 150, abre de 10 AM a 6 PM. Te dejas llevar por un canal; chaleco incluido.",
+"Shallow channel reached by boat tour or kayak. No gate or fee.":"Canal poco profundo al que se llega en lancha o kayak. Sin acceso ni cuota.",
+"Don’t touch or climb stromatolites, and don’t scrub with the lagoon sand. The town asks visitors to skip all sunscreen in the lagoon, including biodegradable.":"No toques ni te subas a los estromatolitos, y no te exfolies con la arena de la laguna. El municipio pide no usar ningún bloqueador en la laguna, ni siquiera biodegradable.",
+/* bacalar rentals */
+"MXN 200/h":"MXN 200/h","Kayak rental, Magic Bacalar":"Renta de kayak, Magic Bacalar",
+"Kayak MXN 200 an hour (vest, paddle, dry bag), paddleboard MXN 250 an hour for experienced riders. Office on Av. 3 between Calle 36 and 38.":"Kayak MXN 200 la hora (chaleco, remo, bolsa seca), paddleboard MXN 250 la hora para quien ya tiene experiencia. Oficina en Av. 3 entre Calle 36 y 38.",
+"Sunrise or sunset kayak tour":"Tour en kayak al amanecer o atardecer","2 hours, includes Canal de los Piratas; extra people MXN 600 each.":"2 horas, incluye el Canal de los Piratas; persona extra MXN 600.",
+"Private sailboat, 2 hours":"Velero privado, 2 horas","Per boat. Hobie Wave 13 (1–3 people) MXN 1,700; Hobie 21 (1–6 people) MXN 3,400.":"Por barco. Hobie Wave 13 (1–3 personas) MXN 1,700; Hobie 21 (1–6 personas) MXN 3,400.",
+"Double kayak at Los Rápidos":"Kayak doble en Los Rápidos","Single kayak MXN 200 an hour; lockers MXN 50 a day.":"Kayak individual MXN 200 la hora; casilleros MXN 50 al día.",
+"Town boat tour, per person":"Paseo en lancha desde el pueblo, por persona",
+"About 2 hours past Cenote Negro, Isla de los Pájaros and Canal de los Piratas, from the town balneario.":"Unas 2 horas pasando por Cenote Negro, Isla de los Pájaros y Canal de los Piratas, desde el balneario del pueblo.",
+"Private":"Privado","Sail Bacalar catamaran":"Catamarán Sail Bacalar",
+"Classic private 4-hour tour listed at $5,000 for 2 people plus $800 MXN per extra person; max 14.":"Tour privado clásico de 4 horas en $5,000 para 2 personas más $800 MXN por persona extra; máximo 14.",
+"Bike, golf-cart and car rentals inside Bacalar were not verified.":"No se verificó renta de bicis, carritos de golf ni autos dentro de Bacalar.",
+/* bacalar deals */
+"El Aserradero and Calle 18 dock":"El Aserradero y el muelle de la Calle 18","No entry fee for lagoon access.":"Sin cuota para entrar a la laguna.",
+"Cenote Azul entry":"Entrada a Cenote Azul","Cheapest paid swim in the area.":"El lugar de pago más barato para nadar en la zona.",
+"Kids less":"Niños pagan menos","Los Rápidos child rate":"Tarifa infantil en Los Rápidos",
+"MXN 150 for ages 2–10 against MXN 200 for adults. Confirm the child’s age first.":"MXN 150 de 2 a 10 años contra MXN 200 para adultos. Primero confirma la edad del niño.",
+"Magic Bacalar shared sailing":"Velero compartido Magic Bacalar",
+"Only in May, June, September, October and November, so not in Dec–Jan. The all-day kayak deal (MXN 600) is also low-season only.":"Solo en mayo, junio, septiembre, octubre y noviembre, así que no en dic–ene. La oferta de kayak todo el día (MXN 600) también es solo de temporada baja.",
+"No coupon codes were verified for Bacalar. Resident discounts exist at some spots, so carry ID only if one applies.":"No se verificaron cupones para Bacalar. Algunos lugares tienen descuento para residentes; lleva identificación solo si aplica.",
+/* bacalar getting there */
+"Mon, Jan 4, after the 1:00 PM checkout in Playa":"Lun 4 ene, después de la salida de la 1:00 PM en Playa",
+"Playa del Carmen → Bacalar on Highway 307, south":"Playa del Carmen → Bacalar por la carretera 307, hacia el sur",
+"279 km":"279 km","About 3.5–4 hours":"Unas 3.5–4 horas",
+"The crew’s rental car. Confirm whether a car seat or booster is needed":"El auto rentado del grupo. Confirma si se necesita silla o elevador para el niño",
+"Casa Maco, Avenida 13, Bacalar, through Wed, Jan 6":"Casa Maco, Avenida 13, Bacalar, hasta el mié 6 ene",
+/* tulum event */
+"10:00 PM; music runs to around sunrise":"10:00 PM; la música sigue hasta el amanecer","3:00 AM":"3:00 AM",
+"18+ only. Tickets for 5 of the 6 adults; one adult stays with the child":"Solo 18+. Boletos para 5 de los 6 adultos; un adulto se queda con el niño",
+"$408.50 each with fees":"$408.50 c/u con cargos","About 54 km, 50 minutes by car":"Unos 54 km, 50 minutos en auto",
+"Non-refundable":"Sin reembolso","Non-transferable":"Intransferible","No re-entry":"Sin reingreso","Bring your passport":"Lleva tu pasaporte","Tickets saved on phone":"Boletos guardados en el celular","No backpacks":"Sin mochilas",
+"≈ 15 min":"≈ 15 min","Car or taxi from La Veleta":"Auto o taxi desde La Veleta",
+"About 10 km. Locals say about 15 minutes off-peak; expect a slow crawl after the show. Parking and a taxi bay with fixed fares.":"Unos 10 km. Los locales dicen que unos 15 minutos sin tráfico; al salir del evento espera avanzar muy lento. Hay estacionamiento y sitio de taxis con tarifa fija.",
+"Tu Tulum bus · Aldea Zama & La Veleta stop":"Autobús Tu Tulum · parada Aldea Zama y La Veleta",
+"Pemex Kukulkán. Departs 10:30 PM, 11:30 PM, 12:30 AM and 1:30 AM. Early-bird price; pay 50% now and the rest in cash at boarding. Return 7:30–11 AM.":"Pemex Kukulkán. Sale a las 10:30 PM, 11:30 PM, 12:30 AM y 1:30 AM. Precio early bird; pagas 50% ahora y el resto en efectivo al subir. Regreso de 7:30 a 11 AM.",
+"Tu Tulum bus from Playa (Chedraui lot)":"Autobús Tu Tulum desde Playa (estacionamiento de Chedraui)",
+"One departure at 10:30 PM, early bird. Returns only after the show ends.":"Una salida a las 10:30 PM, early bird. Regresa solo cuando termina el evento.",
+"Some ticket pages still show the venue as Km 200 on Highway 307. Check that your tickets say UX Arena at Km 237.":"Algunas páginas de boletos todavía muestran el lugar en el Km 200 de la carretera 307. Revisa que tus boletos digan UX Arena en el Km 237.",
+/* tulum stay */
+"Wed, Jan 6 · 4:00 PM":"Mié 6 ene · 4:00 PM","Fri, Jan 8 · 11:00 AM":"Vie 8 ene · 11:00 AM",
+"Entire villa, 10 guests · 4 bedrooms · 5 baths":"Villa completa, 10 huéspedes · 4 recámaras · 5 baños",
+"6 adults + 1 child; the listing sleeps 10":"6 adultos + 1 niño; el anuncio es para 10","Delyza, hosting 1 month":"Delyza, anfitriona desde hace 1 mes","New listing, 1 review":"Anuncio nuevo, 1 reseña",
+"Ground pool plus a rooftop plunge pool, gourmet kitchen, A/C throughout, 2 gated parking spaces. About a 5-minute walk to central Tulum and 8 minutes to the beach.":"Alberca en planta baja y otra pequeña en la azotea, cocina gourmet, A/C en toda la casa, 2 lugares de estacionamiento con portón. A unos 5 minutos a pie del centro de Tulum y 8 de la playa.",
+/* tulum food */
+"Italian":"Italiana","Open 4–10:30 PM":"Abre de 4 a 10:30 PM","Closed Sundays":"Cierra los domingos","Calle 7 Sur":"Calle 7 Sur","nearby":"muy cerca",
+"Vegan and gluten-free options":"Opciones veganas y sin gluten","Thai street food":"Comida callejera tailandesa","Seafood, big patio":"Mariscos, patio grande",
+"Distances are straight-line from the La Veleta pin. The Jan 6–7 weekend will be busy.":"Distancias en línea recta desde La Veleta. El 6–7 de enero habrá mucha gente.",
+/* tulum beach */
+"Tulum ruins":"Zona arqueológica de Tulum",
+"Foreign visitors, by federal decree from July 2026. Open 8 AM–5 PM, last entry 3:30 PM. Minors can be exempt with ID. Arrive early; little shade.":"Visitantes extranjeros, por decreto federal desde julio de 2026. Abre de 8 AM a 5 PM, último acceso 3:30 PM. Los menores pueden entrar gratis con identificación. Llega temprano; hay poca sombra.",
+"Playa Paraíso, Pescadores & Santa Fe":"Playa Paraíso, Pescadores y Santa Fe",
+"In Parque del Jaguar. No public parking inside; go by bike or taxi. Optional electric shuttle MXN 20 adults, MXN 10 children.":"Dentro del Parque del Jaguar. No hay estacionamiento público adentro; ve en bici o taxi. Shuttle eléctrico opcional MXN 20 adultos, MXN 10 niños.",
+"Hotel-zone public accesses":"Accesos públicos en la zona hotelera",
+"Conchitas (km 4.5) and Del Pueblo (km 5.5), opened in late 2025.":"Conchitas (km 4.5) y Del Pueblo (km 5.5), abiertos a finales de 2025.",
+"≈ MXN 500":"≈ MXN 500","Clear water and small turtles. Snorkel rental about MXN 80–150. Go at opening.":"Agua cristalina y tortuguitas. Renta de snorkel aprox. MXN 80–150. Ve a la hora de apertura.",
+"At gate":"En la entrada","First stop on the Cobá road. Fee not verified.":"Primera parada en la carretera a Cobá. Cuota no verificada.",
+"Range reported in 2026 guides; best with a car.":"Rango reportado en guías de 2026; mejor ir en auto.",
+"Cenote fees are set by each site, so the gate price rules. Bring cash and skip sunscreen at cenotes where asked.":"Cada cenote pone su cuota, así que manda el precio de la entrada. Lleva efectivo y no uses bloqueador donde lo pidan.",
+/* tulum rentals */
+"MXN 250/day":"MXN 250/día","Bikes, Tulum Rental Co":"Bicis, Tulum Rental Co",
+"E-bikes MXN 400, scooters MXN 500–700, ATVs MXN 800 a day. Free delivery in downtown Tulum.":"Bicis eléctricas MXN 400, motonetas MXN 500–700, cuatrimotos MXN 800 al día. Entrega gratis en el centro de Tulum.",
+"from MXN 594":"desde MXN 594","Happy Ride scooters (La Veleta)":"Motonetas Happy Ride (La Veleta)",
+"E-bikes from MXN 600 a day. Delivery MXN 180. MXN 3,000 card hold as deposit. Calle 1 Poniente, 8 AM–6 PM.":"Bicis eléctricas desde MXN 600 al día. Entrega MXN 180. Depósito de MXN 3,000 retenido en tarjeta. Calle 1 Poniente, 8 AM–6 PM.",
+"On request":"Bajo pedido","La Siete Tulum":"La Siete Tulum",
+"Bikes and scooters on Calle 7 Sur, delivered in La Veleta. Price confirmed on WhatsApp.":"Bicis y motonetas en Calle 7 Sur, con entrega en La Veleta. Precio por WhatsApp.",
+"USD 22–50/day":"USD 22–50/día","Car rental":"Renta de auto",
+"Plus mandatory Mexican liability insurance, which can raise the price a lot. Rent from a known company.":"Más el seguro de responsabilidad civil obligatorio en México, que puede subir mucho el precio. Renta con una empresa conocida.",
+"For 7 people and the Jan 6 night, a taxi or the event bus is simpler than scooters. The ride from town to the beach is flat, about 15–25 minutes by bike.":"Para 7 personas y la noche del 6 de enero, un taxi o el autobús del evento es más sencillo que las motonetas. Del centro a la playa es plano, unos 15–25 minutos en bici.",
+/* tulum deals */
+"Cut fees":"Cuotas rebajadas","Tulum ruins now MXN 265":"Zona arqueológica de Tulum ahora en MXN 265",
+"Federal fees dropped on July 20, 2026 and stay through 2027; the old price topped MXN 500.":"Las cuotas federales bajaron el 20 de julio de 2026 y siguen así en 2027; antes costaba más de MXN 500.",
+"Parque del Jaguar beaches":"Playas del Parque del Jaguar","No charge for beach access, per the state government.":"Sin costo para entrar a la playa, según el gobierno del estado.",
+"Save 23%":"Ahorra 23%","Happy Ride scooters":"Motonetas Happy Ride","Advertised MXN 594 a day against MXN 770 on its La Veleta page.":"Anunciado en MXN 594 al día contra MXN 770 en su página de La Veleta.",
+"Book early":"Reserva pronto","Event bus and tickets":"Autobús y boletos del evento",
+"Tier 1 (early bird) is lower than Tiers 2 and 3 for both the bus and the tickets.":"La fase 1 (early bird) es más barata que las fases 2 y 3, tanto para el autobús como para los boletos.",
+"No coupon codes were verified for Tulum. Rental delivery is 50% off only for stays of 3+ days, so it won’t apply to 2 nights.":"No se verificaron cupones para Tulum. La entrega de rentas tiene 50% de descuento solo en estancias de 3+ días, así que no aplica para 2 noches.",
+/* tulum getting there */
+"Wed, Jan 6, in time for the 4:00 PM check-in":"Mié 6 ene, a tiempo para la entrada de las 4:00 PM",
+"Bacalar → Tulum (La Veleta), north on Highway 307":"Bacalar → Tulum (La Veleta), hacia el norte por la carretera 307",
+"About 215 km":"Unos 215 km","About 2.5 hours":"Unas 2.5 horas","The crew’s rental car":"El auto rentado del grupo",
+"Black Coffee at Zamna Tulum, doors 10:00 PM":"Black Coffee en Zamna Tulum, apertura 10:00 PM",
+/* cancun */
+"Fairfield Inn & Suites Cancun Airport · 2 rooms":"Fairfield Inn & Suites Cancun Airport · 2 habitaciones",
+"2.4 km":"2.4 km","3:00 PM on Jan 8":"3:00 PM del 8 ene",
+"About 10:30–11:00 AM on Jan 9, for the 3:05 PM flight":"Hacia las 10:30–11:00 AM del 9 ene, para el vuelo de las 3:05 PM",
+"Free breakfast and a free 24/7 airport shuttle you should reserve. WhatsApp <span class=\"mono\">998 241 7270</span>":"Desayuno gratis y shuttle gratis al aeropuerto 24/7 que hay que reservar. WhatsApp <span class=\"mono\">998 241 7270</span>",
+"Not retrieved":"No disponibles",
+"Courtyard Cancun Airport (4.0 km, complimentary shuttle) or Hilton Garden Inn Cancun Airport, on the airport side of the highway":"Courtyard Cancun Airport (4.0 km, shuttle de cortesía) o Hilton Garden Inn Cancun Airport, del lado del aeropuerto de la carretera",
+"Fri, Jan 8, after the 11:00 AM checkout in Tulum":"Vie 8 ene, después de la salida de las 11:00 AM en Tulum",
+"La Veleta, Tulum → Cancún airport hotel":"La Veleta, Tulum → hotel junto al aeropuerto de Cancún",
+"About 1 h 45 min to 2 h 15 min via Highway 307":"De 1 h 45 min a 2 h 15 min por la carretera 307",
+"Fairfield Inn & Suites Cancun Airport recommended, check-in 3:00 PM":"Se recomienda Fairfield Inn & Suites Cancun Airport, entrada 3:00 PM",
+/* to-do */
+"Buy 5 general-admission tickets for Black Coffee, Jan 6":"Comprar 5 boletos de entrada general para Black Coffee, 6 ene",
+"Early Bird $144 each. Tier 1 is cheapest and sells out first.":"Early Bird $144 c/u. La fase 1 es la más barata y se agota primero.",
+"Book Slaven’s Jan 3 transfer, Cancún airport → Real del Sol":"Reservar el traslado de Slaven del 3 ene, aeropuerto de Cancún → Real del Sol",
+"Happy Shuttle, one way, taxes included. The pick for 1 passenger.":"Happy Shuttle, sencillo, impuestos incluidos. La mejor opción para 1 pasajero.",
+"Book 2 rooms at a Cancún airport hotel for Jan 8–9":"Reservar 2 habitaciones en un hotel junto al aeropuerto de Cancún para el 8–9 ene",
+"Fairfield Inn & Suites recommended; reserve its free airport shuttle on WhatsApp.":"Se recomienda Fairfield Inn & Suites; reserva su shuttle gratis al aeropuerto por WhatsApp.",
+"Can all 7 stay at Real del Sol?":"¿Pueden quedarse los 7 en Real del Sol?","The Playa listing is for 6 guests. Ask Ismael.":"El anuncio de Playa es para 6 huéspedes. Pregúntale a Ismael.",
+"Private pool or community pools in Playa?":"¿Alberca privada o comunitaria en Playa?","The listing says both. Confirm with the host.":"El anuncio dice las dos cosas. Confírmalo con el anfitrión.",
+"Add the child’s age":"Agregar la edad del niño",
+"Decides car seat or booster, ferry child fares (up to 1.20 m) and the Los Rápidos rate (ages 2–10).":"Define si hace falta silla o elevador, la tarifa infantil del ferry (hasta 1.20 m) y la de Los Rápidos (2 a 10 años).",
+"Tickets say UX Arena, Km 237?":"¿Los boletos dicen UX Arena, Km 237?","Some pages still list Km 200 on Highway 307.":"Algunas páginas todavía indican el Km 200 de la carretera 307.",
+/* booked */
+"FLL → CUN · Sun, Jan 3":"FLL → CUN · dom 3 ene","CUN → FLL · Sat, Jan 9":"CUN → FLL · sáb 9 ene",
+"10:25 AM → 12:25 PM · Slaven":"10:25 AM → 12:25 PM · Slaven","3:05 PM → 4:53 PM · Slaven":"3:05 PM → 4:53 PM · Slaven",
+"Real del Sol, Playa del Carmen":"Real del Sol, Playa del Carmen","Dec 28 – Jan 4 · Airbnb, host Ismael":"28 dic – 4 ene · Airbnb, anfitrión Ismael",
+"Jan 4 – Jan 6 · Airbnb, host Karla":"4 ene – 6 ene · Airbnb, anfitriona Karla","La Veleta villa, Tulum":"Villa en La Veleta, Tulum","Jan 6 – Jan 8 · Airbnb, host Delyza":"6 ene – 8 ene · Airbnb, anfitriona Delyza",
+/* tips */
+"The group":"El grupo","6 adults and 1 child. The child’s age matters for car seats, boosters, ferry child fares (up to 1.20 m) and the Los Rápidos child rate (ages 2–10).":"6 adultos y 1 niño. La edad del niño importa para sillas de auto, elevadores, tarifas infantiles del ferry (hasta 1.20 m) y la tarifa infantil de Los Rápidos (2 a 10 años).",
+"Car or booster seat":"Silla de auto o elevador","Slaven’s Jan 3 transfer is for one adult, so no child seat then. For the crew’s rental car, confirm whether a car seat or booster is required.":"El traslado de Slaven del 3 ene es para un adulto, así que ahí no hace falta silla. Para el auto rentado del grupo, confirma si se requiere silla o elevador.",
+"Playa house size":"Tamaño de la casa en Playa","The Real del Sol listing is for 6 guests; confirm with the host that all 7 can stay.":"El anuncio de Real del Sol es para 6 huéspedes; confirma con el anfitrión que pueden quedarse los 7.",
+"No sunscreen in Bacalar":"Sin bloqueador en Bacalar","The town asks visitors to skip sunscreen in the lagoon, even biodegradable, because it harms the stromatolites. Use sun shirts, hats and shade.":"El municipio pide no usar bloqueador en la laguna, ni siquiera biodegradable, porque daña los estromatolitos. Usa playeras con filtro UV, sombreros y sombra.",
+"Carry cash":"Lleva efectivo","Balnearios, cenotes and the event-bus balance are cash. Carry pesos in small notes. If you book USA Transfers, pay the driver in cash.":"Balnearios, cenotes y el resto del pago del autobús del evento son en efectivo. Lleva pesos en billetes chicos. Si reservas USA Transfers, se le paga al chofer en efectivo.",
+"Little kids":"Niños pequeños","Punta Esmeralda’s shallow cenote and Bacalar’s town balneario (0.5–1.5 m deep) are the gentlest. Use life jackets at deep cenotes like Azul.":"El cenote poco profundo de Punta Esmeralda y el balneario del pueblo en Bacalar (0.5–1.5 m) son los más tranquilos. Usa chaleco en cenotes profundos como el Azul.",
+"Best times":"Mejores horarios","Go to lagoons and cenotes at opening, before the tour buses. Dry season gives the clearest water. Most Bacalar sites close by 6 PM.":"Ve a lagunas y cenotes a la hora de apertura, antes que los autobuses de tours. En temporada seca el agua está más clara. Casi todo en Bacalar cierra a las 6 PM.",
+"Jan 6 night":"Noche del 6 ene","Black Coffee is 18+, so 5 adults go and one adult stays with the child.":"Black Coffee es para mayores de 18, así que van 5 adultos y uno se queda con el niño.",
+/* presets */
+"Plan":"Plan","Budget":"Presupuesto","Payments due":"Pagos pendientes","To decide or confirm":"Por decidir o confirmar","Day by day":"Día a día",
+"Grand total":"Total general","Line items":"Conceptos","Budget breakdown":"Desglose del presupuesto",
+"Paid":"Pagado","Still due":"Por pagar","Other booked":"Otras reservas","Estimated add-ons":"Extras estimados",
+"Booked total":"Total reservado","Paid so far":"Pagado hasta ahora","Next payment":"Próximo pago","days":"días",
+"All stay payments are marked paid":"Todos los pagos de alojamiento están marcados como pagados",
+"Past due date":"Fecha vencida","Due today":"Vence hoy","{n} days left":"Faltan {n} días","Payment due":"Pago pendiente",
+"Day {n}":"Día {n}","Open":"Libre",
+"Listing":"Anuncio","Reservation":"Reservación","Your cost":"Tu costo","Cost":"Costo","Airport":"Aeropuerto",
+"Casa vacacional":"Casa vacacional","Casa Maco / Maco house Bacalar":"Casa Maco / Maco house Bacalar",
+"Luxury Villa: 2 pools, minutes to beach + downtown":"Villa de lujo: 2 albercas, a minutos de la playa y el centro",
+"$575.62 · Full share, due Dec 19":"$575.62 · Parte completa, vence el 19 dic",
+"$436.39 · Full share, due Dec 26":"$436.39 · Parte completa, vence el 26 dic",
+"$351.84 · Booked":"$351.84 · Reservado","$427.16 · Paid (round trip)":"$427.16 · Pagado (viaje redondo)",
+"Expedia flight protection is available until Dec 10, 2026, 6:59 PM ET. Not purchased.":"La protección de vuelo de Expedia está disponible hasta el 10 dic 2026, 6:59 PM ET. No se ha comprado.",
+"One departure at 10:30 PM, early bird. Returns only after the show ends, about 8–11 AM.":"Una salida a las 10:30 PM, early bird. Regresa solo cuando termina el evento, entre 8 y 11 AM aprox.",
+"Cancún International (CUN). Confirm your terminal once the airline issues it.":"Internacional de Cancún (CUN). Confirma tu terminal cuando la aerolínea la asigne.",
+"due Dec 19":"vence 19 dic","due Dec 26":"vence 26 dic","flights paid":"vuelos pagados","shuttle est.":"traslado est.","booked":"reservado","tickets est.":"boletos est.","hotel":"hotel",
+"Pay the Playa house, Casa vacacional":"Pagar la casa de Playa, Casa vacacional",
+"Full share, due Dec 19":"Parte completa, vence el 19 dic",
+"Pay Casa Maco, Bacalar":"Pagar Casa Maco, Bacalar",
+"Full share, due Dec 26":"Parte completa, vence el 26 dic",
+"Decide on Expedia flight protection":"Decidir sobre la protección de vuelo de Expedia",
+"Available until Dec 10, 2026, 6:59 PM ET. Not purchased.":"Disponible hasta el 10 dic 2026, 6:59 PM ET. No se ha comprado.",
+"Plan the open days":"Planear los días libres",
+"Dec 29 – Jan 2 in Playa, Jan 5 in Bacalar (idea: lagoon boat tour past Canal de los Piratas) and Jan 7 in Tulum.":"29 dic – 2 ene en Playa, 5 ene en Bacalar (idea: paseo en lancha por la laguna hasta el Canal de los Piratas) y 7 ene en Tulum.",
+"Tue, Dec 29 – Sat, Jan 2":"Mar 29 dic – sáb 2 ene","Tue, Jan 5":"Mar 5 ene","Thu, Jan 7":"Jue 7 ene",
+"The crew checks in from 3:00 PM at Real del Sol":"El grupo hace check-in desde las 3:00 PM en Real del Sol",
+"Open days. Ideas: Punta Esmeralda for the little one, a Cozumel ferry day, 5th Ave dinners":"Días libres. Ideas: Punta Esmeralda para el peque, un día en Cozumel en ferry, cenas en la 5ª Avenida",
+"Slaven flies FLL–CUN, 10:25 AM–12:25 PM, alone. Transfer not booked; at Real del Sol about 2:30–3:45 PM":"Slaven vuela FLL–CUN, 10:25 AM–12:25 PM, solo. Traslado sin reservar; en Real del Sol hacia las 2:30–3:45 PM",
+"Checkout by 1:00 PM, then drive about 3.5–4 hours south to Bacalar and check in at Casa Maco":"Salida antes de la 1:00 PM y luego unas 3.5–4 horas de manejo al sur hasta Bacalar; check-in en Casa Maco",
+"Open day. Idea: lagoon boat tour past Canal de los Piratas":"Día libre. Idea: paseo en lancha por la laguna hasta el Canal de los Piratas",
+"Drive about 2.5 hours to Tulum for the 4:00 PM check-in. Black Coffee, doors 10:00 PM; one adult stays with the child":"Unas 2.5 horas de manejo a Tulum para el check-in de las 4:00 PM. Black Coffee, apertura 10:00 PM; un adulto se queda con el niño",
+"Open day; likely a slow morning after the show":"Día libre; seguramente una mañana tranquila después del evento",
+"Checkout by 11:00 AM. Drive to a Cancún airport hotel, about 1 h 45 min to 2 h 15 min via Highway 307":"Salida antes de las 11:00 AM. Manejar a un hotel junto al aeropuerto de Cancún, de 1 h 45 min a 2 h 15 min por la carretera 307",
+"Leave the hotel about 10:30–11:00 AM. Slaven flies CUN–FLL, 3:05–4:53 PM":"Salir del hotel hacia las 10:30–11:00 AM. Slaven vuela CUN–FLL, 3:05–4:53 PM",
+"Flights FLL–CUN–FLL":"Vuelos FLL–CUN–FLL","Round trip for Slaven":"Viaje redondo de Slaven",
+"Casa vacacional, Playa del Carmen":"Casa vacacional, Playa del Carmen","Luxury Villa, Tulum":"Villa de lujo, Tulum",
+"Booked":"Reservado",
+"Black Coffee, general admission ×5":"Black Coffee, entrada general ×5","Estimated, not booked":"Estimado, sin reservar",
+"Happy Shuttle, Jan 3":"Happy Shuttle, 3 ene","Cancún airport hotel, Jan 8–9":"Hotel junto al aeropuerto de Cancún, 8–9 ene","Price not retrieved yet":"Precio aún no disponible",
+"Dec 28 – Jan 4 · Airbnb, host Ismael · $575.62, due Dec 19":"28 dic – 4 ene · Airbnb, anfitrión Ismael · $575.62, vence 19 dic",
+"Jan 4 – Jan 6 · Airbnb, host Karla · $436.39, due Dec 26":"4 ene – 6 ene · Airbnb, anfitriona Karla · $436.39, vence 26 dic",
+"Jan 6 – Jan 8 · Airbnb, host Delyza · $351.84":"6 ene – 8 ene · Airbnb, anfitriona Delyza · $351.84",
+"10:25 AM → 12:25 PM · Slaven · $427.16 round trip, paid":"10:25 AM → 12:25 PM · Slaven · $427.16 viaje redondo, pagado",
+"3:05 PM → 4:53 PM · Slaven · same booking":"3:05 PM → 4:53 PM · Slaven · misma reservación",
+"Los Rápidos adult":"Los Rápidos adulto","Kayak 1 h":"Kayak 1 h","Tu Tulum bus":"Autobús Tu Tulum","Winjet web":"Winjet web"
+};
+</script>
+<script>
+(() => {
+/* ---------- icons ---------- */
+const I = {
+  stay:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>',
+  food:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 0-3 3-3 6s1 3 3 3v9"/></svg>',
+  beach:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><circle cx="17" cy="7" r="3"/><path d="M3 13l7-7M6 6l4 0 0 4"/></svg>',
+  rent:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-8h5l3 8M9 8h3M14 8l-2 8"/></svg>',
+  deal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg>',
+  go:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 17h14M7 17l1.5-6h7L17 17"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/><path d="M9 11l1-3h4l1 3"/></svg>',
+  plane:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>',
+  music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+  car:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 11l2-5h10l2 5h1v6h-2v2h-3v-2H9v2H6v-2H4v-6zM7.5 11h9l-1.2-3H8.7z"/></svg>',
+  home:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9H6v-9H3z"/></svg>',
+  wave:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M3 13c3 0 3-3 6-3s3 3 6 3 3-3 6-3"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>',
+  people:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><circle cx="18" cy="10" r="2.5"/></svg>',
+  seat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h6l1 9H8z"/><path d="M6 12h12l-1 6H7zM8 18v3M16 18v3"/></svg>',
+  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
+  cash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>',
+  kid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 11h8M10 21l2-6 2 6"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  moon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4a8.5 8.5 0 1 0 11.5 11.5z"/></svg>',
+  copy:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
+  ext:'<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>'
+};
+const gmap = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const ES = window.ES_DICT || {};
+const MISS = window.__miss = new Set();
+const primaryLang = ()=>((navigator.languages&&navigator.languages[0])||navigator.language||'');
+let LANG = (()=>{ try{ const v=localStorage.getItem('rm-lang'); if(v==='en'||v==='es') return v }catch(e){} return /^es\b/i.test(primaryLang())?'es':'en' })();
+const T = x => { if(LANG!=='es'||x==null||x==='') return x; if(Object.prototype.hasOwnProperty.call(ES,x)) return ES[x]; if(/[a-z]{3}/.test(x)) MISS.add(x); return x };
+const F = (x,o)=>T(x).replace(/\{(\w+)\}/g,(m,k)=>o[k]);
+const STATUS = v => v.startsWith('@code:')?`<span class="mono">${v.slice(6)}</span><button class="mini" data-copy="${v.slice(6)}">${T('Copy')}</button>` : v==='@todo'?`<span class="status todo">${T('Not booked yet')}</span>` : v==='@notbought'?`<span class="status todo">${T('Not bought yet')}</span>` : v;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- data ---------- */
+const transfer = { name:'Getting there', icon:'go', blocks:[
+  {t:'facts', rows:[
+    ['When','Sun, Jan 3, after Slaven’s 12:25 PM landing'],
+    ['Route','Cancún airport → Flamboyan 219, Real del Sol, Playa del Carmen'],
+    ['Passengers','Slaven, 1 person'],
+    ['Time','About 50–65 min by private car; at the house about 2:30–3:45 PM'],
+    ['Status','@todo'],
+    ['At the airport','Confirm your terminal. Walk past timeshare and tour sellers and go only to the driver or greeter named on your voucher.', 'wide']
+  ]},
+  {t:'options', items:[
+    {n:'Happy Shuttle', a:'$91', d:'Private, door-to-door, flight tracking. Prepaid. Taxes included.', rec:true},
+    {n:'USA Transfers', a:'$90', d:'Includes 16% tax ($77.59 before tax). Private. Pay cash to the driver on arrival.'},
+    {n:'Canada Luxury Transfers', a:'CAD 120', d:'About $85 USD, confirm the day’s rate. Private. Cash, PayPal or card.'},
+    {n:'Canada Transfers', a:'$98', d:'Taxes included. Private. Same rate as the 4–7 tier. Prepaid.'},
+    {n:'Playa del Carmen Shuttle', a:'from $36 pp', d:'Shared van, hourly 10 AM–10 PM. Confirm it drops at Flamboyan 219 and expect other stops.'},
+    {n:'ADO bus + taxi', a:'≈ MXN 270', d:'From Terminals 2, 3 or 4 to the Playa ADO station, 1 h 10 – 1 h 50 min, then a short taxi to Real del Sol. One page showed MXN 280.'}
+  ], note:'Private rates are per vehicle for the 1–3 passenger tier. Happy Shuttle is the pick: prepaid, door-to-door to a gated house, taxes included. USA Transfers is $1 less if paying cash works for you.'}
+]};
+
+const playaTabs = [
+  { name:'Stay', icon:'stay', blocks:[
+    {t:'facts', rows:[
+      ['Address','<a href="'+gmap('Flamboyan 219, Real del Sol, Playa del Carmen 77710')+'" target="_blank" rel="noopener">Flamboyan 219, Real del Sol, Playa del Carmen 77710 '+I.ext+'</a>','wide'],
+      ['Listing','Casa vacacional'],
+      ['Your cost','$575.62 · Full share, due Dec 19','wide hl'],
+      ['Check-in','Mon, Dec 28 · 3:00 PM','hl'],
+      ['Checkout','Mon, Jan 4 · 1:00 PM','hl'],
+      ['Home','Entire home for 6 guests · 2 bedrooms · 3 beds · 2.5 baths'],
+      ['This group','6 adults + 1 child. The listing is for 6, so confirm with the host that all 7 can stay'],
+      ['Host','Ismael, hosting 2 years'],
+      ['Rating','★ 4.33 from 3 reviews'],
+    ]},
+    {t:'callout', title:'Good to know', text:'Gated, 24/7 security. Electronic gate keys come after booking. A/C downstairs and in bedrooms, covered garage, washer and kitchen. Highlights say private pool but the description lists community pools, so confirm which.'}
+  ]},
+  { name:'Food', icon:'food', blocks:[
+    {t:'places', town:'Playa del Carmen', items:[
+      {n:'La Vagabunda', tag:'5th Ave · Mexican, big breakfast', r:4.7, c:'8,035', ta:1, d:3.5},
+      {n:'Zitla', tag:'Mexican-Caribbean', r:4.9, c:'5,146', ta:1, d:3.9},
+      {n:'Kascabal', tag:'5th Ave', r:4.8, c:'1,801', d:4.0},
+      {n:'Caruso Hostaria', tag:'Italian, pizza', r:4.8, c:'1,534', d:3.4},
+      {n:'India Jones', tag:'Indian · open 4–10 PM', r:4.8, c:'774', d:3.3},
+      {n:'Quinta de Piedra', tag:'Mexican, brunch', r:4.5, c:'957', d:3.2},
+      {n:'Porfirio’s', tag:'Mexican, priciest tier', r:4.9, c:'6,028', ta:1, d:4.0, about:true}
+    ], note:'Ratings from Tripadvisor (TA) or a web places index, Nov 28, 2026. Distances are straight-line from Real del Sol.'}
+  ]},
+  { name:'Beach & water', icon:'beach', blocks:[
+    {t:'priced', town:'Playa del Carmen', items:[
+      {p:'Free', n:'Punta Esmeralda', km:'2.0 km', d:'Best for little kids: a shallow cenote stream beside the sea. Showers, toilets, a food truck and a playground. Watch the stream’s current.'},
+      {p:'Free', n:'Playa 88', km:'2.1 km', d:'Quiet and sandy. Showers and toilets about 9 AM–5 PM, no vendors. Free palapas go early.'},
+      {p:'Free', n:'Playa Mamitas', km:'3.5 km', d:'Lively, deep sand, calm water. A beach club behind it rents sunbeds and has a kids’ pool.'},
+      {p:'Ferry', n:'Ferry terminal to Cozumel', d:'See Rentals for Winjet and Ultramar fares.', q:'Playa del Carmen ferry terminal Cozumel'}
+    ], note:'Public beaches in Playa are free; you only pay for sunbeds, umbrellas or a beach club. Sargassum season is roughly April to August, so Dec–Jan is outside it.'}
+  ]},
+  { name:'Rentals', icon:'rent', blocks:[
+    {t:'priced', items:[
+      {p:'MXN 272–320', n:'Winjet ferry to Cozumel', d:'Adult one way MXN 320 at the ticket office, 272 on the web; child MXN 240. Boats every 1–2 hours, 8 AM–10 PM, plus a MXN 23 sanitation fee leaving Playa.'},
+      {p:'MXN 357–420', n:'Ultramar ferry to Cozumel', d:'Premium Plus adult MXN 420, child 357 one way. First boat 9 AM, last from Playa 9 PM. Child fare covers ages 1 to 1.20 m.'},
+      {p:'Day passes', n:'Biciplaya shared bikes', d:'Bike passes by the day, 3 days or 7 days. Check the site for current prices.'},
+      {p:'from MXN 300', n:'PlayaWheels', d:'E-bikes from MXN 350 a day, e-scooters 300, scooters 450, ATVs 900. Free delivery and pick-up.'},
+      {p:'Ask', n:'America Car Rental', d:'Cars and vans in Playa. A 7-person group likely wants a van for the Tulum and Bacalar legs.'},
+      {p:'In park', n:'Xcaret snorkel gear', d:'Only inside the park. No standalone snorkel-gear rental shop was verified.'}
+    ], note:'Golf-cart rentals were not verified for Playa. Ferry timetables and fares differ between sources, so confirm on the operator’s site before buying.'}
+  ]},
+  { name:'Deals', icon:'deal', blocks:[
+    {t:'priced', items:[
+      {p:'15% off', n:'Winjet web fare', d:'Adult one way is MXN 272 online against MXN 320 at the window.'},
+      {p:'Free', n:'All public beaches', d:'No entry fee at Punta Esmeralda, Playa 88 or Mamitas.'},
+      {p:'Residents', n:'Quintana Roo resident ferry plans', d:'MXN 190 adult one way with ID. Only for residents, so likely not for you.'}
+    ], note:'No coupon codes or park promotions were verified for these dates. Xcaret and Xplor sit 10–11 km from the house; check their sites for current prices.'}
+  ]},
+  transfer
+];
+
+const bacalarTabs = [
+  { name:'Stay', icon:'stay', blocks:[
+    {t:'facts', rows:[
+      ['Address','<a href="'+gmap('Avenida 13, Bacalar, Quintana Roo 77930')+'" target="_blank" rel="noopener">Casa Maco · Avenida 13, Bacalar 77930 '+I.ext+'</a>','wide'],
+      ['Listing','Casa Maco / Maco house Bacalar'],
+      ['Your cost','$436.39 · Full share, due Dec 26','wide hl'],
+      ['Check-in','Mon, Jan 4','hl'],['Checkout','Wed, Jan 6','hl'],
+      ['Home','Entire home, 8 guests · 3 bedrooms · 5 beds · 2.5 baths'],
+      ['This group','6 adults + 1 child; the listing sleeps 8'],
+      ['Host','Karla, hosting 6 years'],
+      ['Rating','★ 4.69 from 90 reviews'],
+      ['Lagoon','About 4 blocks, a 10-minute walk to the lagoon and the fort'],
+    ]},
+    {t:'callout', title:'Good to know', text:'Shared pool, private patio with garden, kitchen, wifi, free parking. The listing shows no smoke alarm and no carbon monoxide alarm.'}
+  ]},
+  { name:'Food', icon:'food', blocks:[
+    {t:'places', town:'Bacalar', items:[
+      {n:'Hijos del Cocho', tag:'Mexican-Caribbean', r:4.9, c:'467', ta:1, d:0.8},
+      {n:'La Playita', tag:'Beachfront terrace, ceviche', r:4.5, c:'10,605', d:0.8},
+      {n:'Mango y Chile', tag:'Near the fort', r:4.5, c:'1,825', d:0.9},
+      {n:'Mi Burrito', tag:'Closed Wednesdays', r:4.8, c:'1,646', d:1.2},
+      {n:'Waah Cocina de Origen', tag:'Mexican', r:4.8, c:'793', d:0.5, label:'in town'},
+      {n:'Pueblo Chiclero', tag:'Seafood', r:4.9, c:'245', d:2.2},
+      {n:'Chiltepín Marisquillos', tag:'Seafood', r:4.7, c:'1,001', d:2.5}
+    ], note:'Distances are straight-line from the Avenida 13 pin. Cash is handy at smaller places.'}
+  ]},
+  { name:'Beach & water', icon:'beach', blocks:[
+    {t:'priced', town:'Bacalar', items:[
+      {p:'MXN 30–150', n:'Balneario Ejidal Mágico', km:'0.8 km', d:'Town swimming spot: shallow sandy water (0.5–1.5 m), docks, swings and kayaks. Two 2026 guides disagree on the fee, so confirm at the gate. Cash only. About 10 AM–6:30 PM.'},
+      {p:'Free', n:'El Aserradero public access', d:'Free public access on the Costera at Calle 14, open about 6 AM–6 PM. Good for sunrise.'},
+      {p:'Free', n:'Public dock at Calle 18', d:'A simple public access off the Costera.'},
+      {p:'MXN 25', n:'Cenote Azul', km:'4.7 km', d:'Deep (about 90 m) cenote on the highway. Life jackets MXN 50, open 10 AM–6 PM daily, no alcohol, please skip sunscreen.'},
+      {p:'MXN 150–200', n:'Los Rápidos', km:'8 km', d:'Adult MXN 200, child 2–10 MXN 150, open 10 AM–6 PM. Float down a channel; life jacket included.'},
+      {p:'Free', n:'Canal de los Piratas', d:'Shallow channel reached by boat tour or kayak. No gate or fee.'}
+    ], note:'Don’t touch or climb stromatolites, and don’t scrub with the lagoon sand. The town asks visitors to skip all sunscreen in the lagoon, including biodegradable.'}
+  ]},
+  { name:'Rentals', icon:'rent', blocks:[
+    {t:'priced', items:[
+      {p:'MXN 200/h', n:'Kayak rental, Magic Bacalar', d:'Kayak MXN 200 an hour (vest, paddle, dry bag), paddleboard MXN 250 an hour for experienced riders. Office on Av. 3 between Calle 36 and 38.'},
+      {p:'MXN 2,600', n:'Sunrise or sunset kayak tour', d:'2 hours, includes Canal de los Piratas; extra people MXN 600 each.'},
+      {p:'MXN 1,700–3,400', n:'Private sailboat, 2 hours', d:'Per boat. Hobie Wave 13 (1–3 people) MXN 1,700; Hobie 21 (1–6 people) MXN 3,400.'},
+      {p:'MXN 400/h', n:'Double kayak at Los Rápidos', d:'Single kayak MXN 200 an hour; lockers MXN 50 a day.'},
+      {p:'MXN 300–350', n:'Town boat tour, per person', d:'About 2 hours past Cenote Negro, Isla de los Pájaros and Canal de los Piratas, from the town balneario.'},
+      {p:'Private', n:'Sail Bacalar catamaran', d:'Classic private 4-hour tour listed at $5,000 for 2 people plus $800 MXN per extra person; max 14.'}
+    ], note:'Bike, golf-cart and car rentals inside Bacalar were not verified.'}
+  ]},
+  { name:'Deals', icon:'deal', blocks:[
+    {t:'priced', items:[
+      {p:'Free', n:'El Aserradero and Calle 18 dock', d:'No entry fee for lagoon access.'},
+      {p:'MXN 25', n:'Cenote Azul entry', d:'Cheapest paid swim in the area.'},
+      {p:'Kids less', n:'Los Rápidos child rate', d:'MXN 150 for ages 2–10 against MXN 200 for adults. Confirm the child’s age first.'},
+      {p:'15% off', n:'Magic Bacalar shared sailing', d:'Only in May, June, September, October and November, so not in Dec–Jan. The all-day kayak deal (MXN 600) is also low-season only.'}
+    ], note:'No coupon codes were verified for Bacalar. Resident discounts exist at some spots, so carry ID only if one applies.'}
+  ]},
+  { name:'Getting there', icon:'go', blocks:[
+    {t:'facts', rows:[
+      ['When','Mon, Jan 4, after the 1:00 PM checkout in Playa'],
+      ['Route','Playa del Carmen → Bacalar on Highway 307, south'],
+      ['Distance','279 km','hl'],['Drive time','About 3.5–4 hours','hl'],
+      ['How','The crew’s rental car. Confirm whether a car seat or booster is needed'],
+      ['Arrive','Casa Maco, Avenida 13, Bacalar, through Wed, Jan 6']
+    ]}
+  ]}
+];
+
+const tulumTabs = [
+  { name:'Black Coffee', icon:'music', blocks:[
+    {t:'ticket'},
+    {t:'facts', rows:[
+      ['Venue','<a href="'+gmap('UX Arena, Carretera Federal 307 Km 237, Chemuyil 77776')+'" target="_blank" rel="noopener">UX Arena, Carretera Federal 307 Km 237, Chemuyil '+I.ext+'</a>','wide'],
+      ['Doors','10:00 PM; music runs to around sunrise','hl'],
+      ['Gates close','3:00 AM','hl'],
+      ['Age','18+ only. Tickets for 5 of the 6 adults; one adult stays with the child'],
+      ['VIP','$408.50 each with fees'],
+      ['From Playa','About 54 km, 50 minutes by car'],
+      ['Tickets','@notbought']
+    ]},
+    {t:'rules', items:['Non-refundable','Non-transferable','No re-entry','Bring your passport','Tickets saved on phone','No backpacks']},
+    {t:'priced', items:[
+      {p:'≈ 15 min', n:'Car or taxi from La Veleta', d:'About 10 km. Locals say about 15 minutes off-peak; expect a slow crawl after the show. Parking and a taxi bay with fixed fares.'},
+      {p:'MXN 475', n:'Tu Tulum bus · Aldea Zama & La Veleta stop', d:'Pemex Kukulkán. Departs 10:30 PM, 11:30 PM, 12:30 AM and 1:30 AM. Early-bird price; pay 50% now and the rest in cash at boarding. Return 7:30–11 AM.'},
+      {p:'MXN 550', n:'Tu Tulum bus from Playa (Chedraui lot)', d:'One departure at 10:30 PM, early bird. Returns only after the show ends, about 8–11 AM.'}
+    ], note:'Some ticket pages still show the venue as Km 200 on Highway 307. Check that your tickets say UX Arena at Km 237.'}
+  ]},
+  { name:'Stay', icon:'stay', blocks:[
+    {t:'facts', rows:[
+      ['Address','<a href="'+gmap('La Veleta 8, Tulum, Quintana Roo 77760')+'" target="_blank" rel="noopener">La Veleta 8, Tulum 77760 '+I.ext+'</a>','wide'],
+      ['Listing','Luxury Villa: 2 pools, minutes to beach + downtown'],
+      ['Your cost','$351.84 · Booked','wide hl'],
+      ['Check-in','Wed, Jan 6 · 4:00 PM','hl'],['Checkout','Fri, Jan 8 · 11:00 AM','hl'],
+      ['Home','Entire villa, 10 guests · 4 bedrooms · 5 baths'],
+      ['This group','6 adults + 1 child; the listing sleeps 10'],
+      ['Host','Delyza, hosting 1 month'],['Rating','New listing, 1 review']
+    ]},
+    {t:'callout', title:'Good to know', text:'Ground pool plus a rooftop plunge pool, gourmet kitchen, A/C throughout, 2 gated parking spaces. About a 5-minute walk to central Tulum and 8 minutes to the beach.'}
+  ]},
+  { name:'Food', icon:'food', blocks:[
+    {t:'places', town:'Tulum', items:[
+      {n:'Il Bacaro La Veleta', tag:'Italian', r:4.8, c:'2,433', d:0.3},
+      {n:'Boccanera Pizzeria', tag:'Open 4–10:30 PM', r:4.8, c:'798', d:0.1},
+      {n:'Best Tacos Pepe', tag:'Closed Sundays', r:4.8, c:'802', d:0.3},
+      {n:'La Taquería Pinches Tacos', tag:'Calle 7 Sur', r:4.7, c:'999', ta:1, d:0.05, label:'nearby'},
+      {n:'Burrito Amor', tag:'Vegan and gluten-free options', r:4.6, c:'7,674', d:0.5},
+      {n:'Sukhothai', tag:'Thai street food', r:4.9, c:'1,811', d:0.8},
+      {n:'La Negra Tomasa', tag:'Seafood, big patio', r:4.7, c:'6,147', d:1.9}
+    ], note:'Distances are straight-line from the La Veleta pin. The Jan 6–7 weekend will be busy.'}
+  ]},
+  { name:'Beach & water', icon:'beach', blocks:[
+    {t:'priced', town:'Tulum', items:[
+      {p:'MXN 265', n:'Tulum ruins', km:'4.9 km', d:'Foreign visitors, by federal decree from July 2026. Open 8 AM–5 PM, last entry 3:30 PM. Minors can be exempt with ID. Arrive early; little shade.'},
+      {p:'Free', n:'Playa Paraíso, Pescadores & Santa Fe', d:'In Parque del Jaguar. No public parking inside; go by bike or taxi. Optional electric shuttle MXN 20 adults, MXN 10 children.', q:'Playa Paraiso Tulum'},
+      {p:'Free', n:'Hotel-zone public accesses', d:'Conchitas (km 4.5) and Del Pueblo (km 5.5), opened in late 2025.', q:'Playa Conchitas Tulum'},
+      {p:'≈ MXN 500', n:'Gran Cenote', km:'5 km', d:'Clear water and small turtles. Snorkel rental about MXN 80–150. Go at opening.'},
+      {p:'At gate', n:'Cenote Calavera', km:'3.3 km', d:'First stop on the Cobá road. Fee not verified.'},
+      {p:'MXN 450–500', n:'Dos Ojos', km:'16 km', d:'Range reported in 2026 guides; best with a car.'}
+    ], note:'Cenote fees are set by each site, so the gate price rules. Bring cash and skip sunscreen at cenotes where asked.'}
+  ]},
+  { name:'Rentals', icon:'rent', blocks:[
+    {t:'priced', items:[
+      {p:'MXN 250/day', n:'Bikes, Tulum Rental Co', d:'E-bikes MXN 400, scooters MXN 500–700, ATVs MXN 800 a day. Free delivery in downtown Tulum.'},
+      {p:'from MXN 594', n:'Happy Ride scooters (La Veleta)', d:'E-bikes from MXN 600 a day. Delivery MXN 180. MXN 3,000 card hold as deposit. Calle 1 Poniente, 8 AM–6 PM.'},
+      {p:'On request', n:'La Siete Tulum', d:'Bikes and scooters on Calle 7 Sur, delivered in La Veleta. Price confirmed on WhatsApp.'},
+      {p:'USD 22–50/day', n:'Car rental', d:'Plus mandatory Mexican liability insurance, which can raise the price a lot. Rent from a known company.'}
+    ], note:'For 7 people and the Jan 6 night, a taxi or the event bus is simpler than scooters. The ride from town to the beach is flat, about 15–25 minutes by bike.'}
+  ]},
+  { name:'Deals', icon:'deal', blocks:[
+    {t:'priced', items:[
+      {p:'Cut fees', n:'Tulum ruins now MXN 265', d:'Federal fees dropped on July 20, 2026 and stay through 2027; the old price topped MXN 500.'},
+      {p:'Free', n:'Parque del Jaguar beaches', d:'No charge for beach access, per the state government.'},
+      {p:'Save 23%', n:'Happy Ride scooters', d:'Advertised MXN 594 a day against MXN 770 on its La Veleta page.'},
+      {p:'Book early', n:'Event bus and tickets', d:'Tier 1 (early bird) is lower than Tiers 2 and 3 for both the bus and the tickets.'}
+    ], note:'No coupon codes were verified for Tulum. Rental delivery is 50% off only for stays of 3+ days, so it won’t apply to 2 nights.'}
+  ]},
+  { name:'Getting there', icon:'go', blocks:[
+    {t:'facts', rows:[
+      ['When','Wed, Jan 6, in time for the 4:00 PM check-in'],
+      ['Route','Bacalar → Tulum (La Veleta), north on Highway 307'],
+      ['Distance','About 215 km','hl'],['Drive time','About 2.5 hours','hl'],
+      ['How','The crew’s rental car'],
+      ['Tonight','Black Coffee at Zamna Tulum, doors 10:00 PM']
+    ]}
+  ]}
+];
+
+const cancunHotel = { name:'Stay', icon:'stay', blocks:[
+  {t:'facts', rows:[
+    ['Recommended','Fairfield Inn & Suites Cancun Airport · 2 rooms','wide hl'],
+    ['Address','<a href="'+gmap('Fairfield Inn & Suites Cancun Airport')+'" target="_blank" rel="noopener">Blvd. Luis Donaldo Colosio SM 305 Mza 01, L-3-02, Cond. S2-1, Cancún 77533 '+I.ext+'</a>','wide'],
+    ['From the airport','2.4 km'],['Check-in','3:00 PM on Jan 8'],
+    ['Leave','About 10:30–11:00 AM on Jan 9, for the 3:05 PM flight'],
+    ['Airport','Cancún International (CUN). Confirm your terminal once the airline issues it.','wide'],
+    ['Included','Free breakfast and a free 24/7 airport shuttle you should reserve. WhatsApp <span class="mono">998 241 7270</span>'],
+    ['Prices','Not retrieved'],['Status','@todo'],
+    ['Backup','Courtyard Cancun Airport (4.0 km, complimentary shuttle) or Hilton Garden Inn Cancun Airport, on the airport side of the highway','wide']
+  ]}
+]};
+
+const STOPS = [
+  {date:'Dec 28', short:'Crew arrives', scene:'playa', color:'--c-playa', icon:'home', big:'Playa', kick:'Mon, Dec 28', title:'The crew arrives in Playa del Carmen', sub:'Check-in from 3:00 PM · Real del Sol, Flamboyan 219', tabs:playaTabs, costs:[['$575.62','due Dec 19','due']]},
+  {date:'Jan 3', short:'Slaven lands', scene:'flight', color:'--c-fly', icon:'plane', big:'FLL → CUN', kick:'Sun, Jan 3', title:'Slaven lands in Cancún, then Happy Shuttle', sub:'FLL 10:25 AM → CUN 12:25 PM · flying alone · transfer not booked yet', costs:[['$427.16','flights paid','paid'],['$91','shuttle est.','est']], tabs:[
+    {name:'Flight', icon:'plane', blocks:[{t:'flight', from:'FLL', fromN:'Fort Lauderdale', to:'CUN', toN:'Cancún', dep:'Sun, Jan 3 · 10:25 AM', arr:'12:25 PM', extra:[['Cost','$427.16 · Paid (round trip)']], note:'Expedia flight protection is available until Dec 10, 2026, 6:59 PM ET. Not purchased.'}]}, transfer]},
+  {date:'Jan 3', short:'Playa', scene:'playa', color:'--c-playa', icon:'home', big:'Playa', kick:'Sun, Jan 3 → Mon, Jan 4', title:'Playa del Carmen, Slaven joins the crew', sub:'At the house about 2:30–3:45 PM', tabs:playaTabs, costs:[['$575.62','due Dec 19','due']]},
+  {date:'Jan 4', short:'Drive south', scene:'drive', color:'--c-drive', icon:'car', big:'279 km', kick:'Mon, Jan 4', title:'Drive Playa del Carmen to Bacalar', sub:'Checkout by 1:00 PM · about 3.5–4 hours in the crew’s rental car', tabs:[bacalarTabs[5]]},
+  {date:'Jan 4–6', short:'Bacalar', scene:'bacalar', color:'--c-bacalar', icon:'wave', big:'Bacalar', kick:'Mon, Jan 4 → Wed, Jan 6', title:'Casa Maco, Bacalar', sub:'Lagoon of seven colors · Avenida 13 · sleeps 8', tabs:bacalarTabs, costs:[['$436.39','due Dec 26','due']]},
+  {date:'Jan 6', short:'Drive north', scene:'drive', color:'--c-drive', icon:'car', big:'215 km', kick:'Wed, Jan 6', title:'Drive Bacalar to Tulum', sub:'About 2.5 hours in the crew’s rental car · check-in 4:00 PM', tabs:[tulumTabs[6]]},
+  {date:'Jan 6–8', short:'Tulum + Black Coffee', scene:'tulum', color:'--c-tulum', icon:'music', big:'Tulum', kick:'Wed, Jan 6 → Fri, Jan 8', title:'Tulum, with Black Coffee at Zamna', sub:'Check-in 4:00 PM · doors 10:00 PM · 18+', tabs:tulumTabs, costs:[['$351.84','booked','booked'],['$720','tickets est.','est']]},
+  {date:'Jan 8', short:'To Cancún', scene:'drive', color:'--c-drive', icon:'car', big:'Cancún', kick:'Fri, Jan 8', title:'Drive Tulum to a Cancún airport hotel', sub:'Checkout by 11:00 AM · about 1 h 45 min to 2 h 15 min', costs:[['TBD','hotel','tbd']], tabs:[
+    {name:'Getting there', icon:'go', blocks:[{t:'facts', rows:[
+      ['When','Fri, Jan 8, after the 11:00 AM checkout in Tulum'],
+      ['Route','La Veleta, Tulum → Cancún airport hotel'],
+      ['Drive time','About 1 h 45 min to 2 h 15 min via Highway 307','hl'],
+      ['How','The crew’s rental car'],
+      ['Next','Fairfield Inn & Suites Cancun Airport recommended, check-in 3:00 PM']
+    ]}]}, cancunHotel]},
+  {date:'Jan 9', short:'Fly home', scene:'cancun', color:'--c-cancun', icon:'plane', big:'CUN → FLL', kick:'Sat, Jan 9', title:'Slaven flies Cancún to Fort Lauderdale', sub:'Leave the hotel about 10:30–11:00 AM · flight 3:05–4:53 PM', costs:[['$427.16','flights paid','paid'],['TBD','hotel','tbd']], tabs:[
+    {name:'Flight', icon:'plane', blocks:[{t:'flight', from:'CUN', fromN:'Cancún', to:'FLL', toN:'Fort Lauderdale', dep:'Sat, Jan 9 · 3:05 PM', arr:'4:53 PM', extra:[['Leave hotel','About 10:30–11:00 AM'],['Cost','$427.16 · Paid (round trip)']]}]}, cancunHotel]}
+];
+
+/* ---------- scenes (illustrations) ---------- */
+const SCENES = {
+playa:`<svg class="scene" viewBox="0 0 400 272" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CC6E0"/><stop offset=".7" stop-color="#BDEBEF"/><stop offset="1" stop-color="#FFE9C7"/></linearGradient>
+<linearGradient id="se1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1DB7B9"/><stop offset="1" stop-color="#0B6F86"/></linearGradient></defs>
+<rect width="400" height="272" fill="url(#sk1)"/>
+<g class="sunp"><circle cx="300" cy="62" r="34" fill="#FFD35A" opacity=".35"/><circle cx="300" cy="62" r="24" fill="#FFC94A"/></g>
+<g fill="#fff" opacity=".85"><g class="cloud"><ellipse cx="80" cy="50" rx="30" ry="9"/><ellipse cx="98" cy="44" rx="18" ry="10"/></g><g class="cloud c2"><ellipse cx="200" cy="80" rx="24" ry="7"/><ellipse cx="214" cy="75" rx="14" ry="8"/></g></g>
+<rect y="140" width="400" height="80" fill="url(#se1)"/>
+<g class="waves" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"><path d="M-40 158 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><path d="M-30 178 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" stroke-opacity=".35"/></g>
+<path d="M0 206 Q120 192 220 204 T400 198 V272 H0Z" fill="#F4D9A8"/>
+<path class="foam" d="M0 206 Q120 192 220 204 T400 198" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".8"/>
+<g transform="translate(70 230)"><g class="sway"><path d="M0 0 C 6 -40 4 -80 18 -118" stroke="#7A4B2A" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g fill="#1E8F5F"><path d="M18 -118 C 40 -128 62 -120 74 -104 C 54 -112 38 -112 18 -114Z"/><path d="M18 -118 C 0 -136 -24 -134 -38 -120 C -16 -124 0 -120 18 -114Z"/><path d="M18 -118 C 30 -144 52 -150 66 -146 C 46 -140 32 -130 20 -114Z"/><path d="M18 -118 C 8 -146 -10 -154 -24 -152 C -6 -144 8 -132 16 -114Z"/><path d="M18 -118 C 44 -110 56 -92 58 -76 C 46 -94 34 -104 18 -112Z"/></g></g></g>
+<g transform="translate(250 222)"><path d="M0 0 L40 0 L20 -36Z" fill="#E85A3A"/><path d="M20 -36 V 26" stroke="#5B3A22" stroke-width="2.5"/><path d="M0 0 Q20 6 40 0" fill="#C9472B"/></g>
+<rect x="300" y="236" width="44" height="10" rx="3" fill="#2E86DE" transform="rotate(-6 322 241)"/>
+</svg>`,
+flight:`<svg class="scene" viewBox="0 0 400 272" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6FD6"/><stop offset=".6" stop-color="#7DB8F2"/><stop offset="1" stop-color="#CBE6FA"/></linearGradient></defs>
+<rect width="400" height="272" fill="url(#sk2)"/>
+<g fill="#fff" opacity=".9"><g class="cloud"><ellipse cx="60" cy="200" rx="50" ry="16"/><ellipse cx="90" cy="190" rx="30" ry="18"/></g><g class="cloud c2"><ellipse cx="300" cy="215" rx="60" ry="16"/><ellipse cx="330" cy="203" rx="34" ry="18"/></g><g class="cloud c3"><ellipse cx="210" cy="80" rx="26" ry="8"/></g></g>
+<path id="fpath" d="M40 190 Q200 40 360 150" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round" opacity=".9"/>
+<g font-family="JetBrains Mono, monospace" font-weight="700" font-size="15" fill="#fff"><circle cx="40" cy="190" r="6"/><text x="22" y="176">FLL</text><circle cx="360" cy="150" r="6"/><text x="340" y="136">CUN</text></g>
+<g><path d="M0 0 l-14 -4 v-3 l4 1 l2 -5 h3 l1 6 l12 2 c4 1 4 5 0 6 l-12 2 l-1 6 h-3 l-2 -5 l-4 1 v-3z" fill="#fff" transform="rotate(0) translate(4 -1)"/>
+<animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#fpath"/></animateMotion></g>
+</svg>`,
+drive:`<svg class="scene" viewBox="0 0 400 272" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB667"/><stop offset=".6" stop-color="#FFE0A8"/><stop offset="1" stop-color="#FFF3D6"/></linearGradient></defs>
+<rect width="400" height="272" fill="url(#sk3)"/>
+<g class="sunp"><circle cx="90" cy="80" r="40" fill="#FFF0B8" opacity=".5"/><circle cx="90" cy="80" r="26" fill="#FFD35A"/></g>
+<path d="M0 150 Q60 120 120 140 T240 130 T400 135 V272 H0Z" fill="#5FA66E"/>
+<path d="M0 175 Q80 150 170 168 T400 160 V272 H0Z" fill="#2F7F4F"/>
+<g fill="#1E5E3A"><circle cx="30" cy="172" r="16"/><circle cx="54" cy="166" r="12"/><circle cx="330" cy="160" r="18"/><circle cx="360" cy="166" r="14"/><circle cx="300" cy="170" r="11"/><circle cx="150" cy="170" r="10"/></g>
+<path id="road" d="M-10 272 C 80 232 140 220 200 212 S 330 192 420 186" fill="none" stroke="#3B3F44" stroke-width="30"/>
+<path d="M-10 272 C 80 232 140 220 200 212 S 330 192 420 186" fill="none" stroke="#FFD35A" stroke-width="2.5" stroke-dasharray="12 10" class="lane"/>
+<g><rect x="-13" y="-7" width="26" height="12" rx="3" fill="#E85A3A"/><rect x="-8" y="-12" width="15" height="7" rx="2" fill="#E85A3A"/><rect x="-6" y="-11" width="11" height="5" rx="1" fill="#BFE7F2"/><circle cx="-7" cy="5" r="3" fill="#111"/><circle cx="7" cy="5" r="3" fill="#111"/>
+<animateMotion dur="6s" repeatCount="indefinite" rotate="auto"><mpath href="#road"/></animateMotion></g>
+<g transform="translate(320 120)"><rect x="-2" y="0" width="4" height="40" fill="#5B5F64"/><rect x="-24" y="-18" width="48" height="20" rx="3" fill="#1E8F5F"/><text x="0" y="-4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" fill="#fff">MEX 307</text></g>
+</svg>`,
+bacalar:`<svg class="scene" viewBox="0 0 400 272" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sk4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD8F0"/><stop offset="1" stop-color="#EAF9FB"/></linearGradient></defs>
+<rect width="400" height="272" fill="url(#sk4)"/>
+<g class="sunp"><circle cx="320" cy="56" r="22" fill="#FFE27A"/></g>
+<path d="M0 108 Q100 96 200 104 T400 100 V122 H0Z" fill="#3E8E56"/>
+<rect y="118" width="400" height="154" fill="#1B4F8F"/>
+<g class="bands"><path d="M0 118 H400 V150 Q300 160 200 148 T0 152Z" fill="#E9FBF6"/><path d="M0 150 Q100 160 200 148 T400 150 V172 Q300 182 200 170 T0 176Z" fill="#9BEADF"/><path d="M0 176 Q100 168 200 170 T400 172 V198 Q300 206 200 196 T0 202Z" fill="#40C7CF"/><path d="M0 202 Q100 194 200 196 T400 198 V226 Q300 232 200 224 T0 230Z" fill="#2192C9"/></g>
+<g class="shimmer" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M40 160 h22"/><path d="M230 186 h30"/><path d="M120 212 h18"/><path d="M320 240 h26"/><path d="M90 250 h20"/></g>
+<g fill="#8A5A34"><rect x="10" y="168" width="190" height="9" rx="2"/><rect x="30" y="177" width="4" height="40"/><rect x="90" y="177" width="4" height="40"/><rect x="150" y="177" width="4" height="40"/><rect x="194" y="177" width="4" height="40"/></g>
+<g class="bob"><path d="M262 214 Q300 226 338 214 Q300 220 262 214Z" fill="#FFC94A"/><path d="M262 214 Q300 228 338 214" fill="none" stroke="#E0A020" stroke-width="2"/><circle cx="300" cy="206" r="5" fill="#E85A3A"/><path d="M300 211 v6" stroke="#E85A3A" stroke-width="4"/><path d="M278 200 L322 222" stroke="#333" stroke-width="2.5"/></g>
+<g fill="none" stroke="#1B3A4B" stroke-width="2" stroke-linecap="round" class="birds"><path d="M120 50 q6 -6 12 0 q6 -6 12 0"/><path d="M150 66 q5 -5 10 0 q5 -5 10 0"/></g>
+</svg>`,
+tulum:`<svg class="scene" viewBox="0 0 400 272" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sk5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140F38"/><stop offset=".55" stop-color="#5A2A72"/><stop offset=".85" stop-color="#E2557A"/><stop offset="1" stop-color="#FFB27A"/></linearGradient>
+<linearGradient id="lz" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7CFFE0" stop-opacity=".7"/><stop offset="1" stop-color="#7CFFE0" stop-opacity="0"/></linearGradient></defs>
+<rect width="400" height="272" fill="url(#sk5)"/>
+<g fill="#fff" class="stars"><circle cx="40" cy="30" r="1.4"/><circle cx="90" cy="60" r="1"/><circle cx="150" cy="24" r="1.6"/><circle cx="210" cy="50" r="1"/><circle cx="260" cy="20" r="1.3"/><circle cx="350" cy="40" r="1.1"/><circle cx="380" cy="80" r="1"/><circle cx="20" cy="90" r="1"/></g>
+<circle cx="70" cy="70" r="16" fill="#FFF1C9"/><circle cx="77" cy="65" r="14" fill="#2A1950"/>
+<g class="lasers" style="transform-origin:330px 200px"><path d="M330 200 L250 0 L262 0Z" fill="url(#lz)"/><path d="M330 200 L330 0 L342 0Z" fill="url(#lz)"/><path d="M330 200 L400 10 L410 20Z" fill="url(#lz)"/></g>
+<rect y="196" width="400" height="76" fill="#1A4F6E"/>
+<g class="waves" fill="none" stroke="#FFB27A" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"><path d="M-40 214 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/></g>
+<path d="M0 182 L60 172 L120 176 L170 186 L200 208 L180 272 H0Z" fill="#2C1B3A"/>
+<g fill="#4A2E4F"><rect x="40" y="148" width="80" height="26"/><rect x="52" y="134" width="56" height="16"/><rect x="66" y="124" width="28" height="12"/></g>
+<g fill="#2C1B3A"><rect x="58" y="154" width="8" height="12"/><rect x="76" y="154" width="8" height="12"/><rect x="94" y="154" width="8" height="12"/><rect x="74" y="139" width="12" height="9"/></g>
+<g fill="#FFB27A" opacity=".85"><circle cx="300" cy="196" r="2"/><circle cx="315" cy="196" r="2"/><circle cx="345" cy="196" r="2"/><circle cx="360" cy="196" r="2"/></g>
+</svg>`,
+cancun:`<svg class="scene" viewBox="0 0 400 272" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sk6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9D6"/><stop offset="1" stop-color="#D6F2F4"/></linearGradient></defs>
+<rect width="400" height="272" fill="url(#sk6)"/>
+<g fill="#fff" opacity=".85"><g class="cloud"><ellipse cx="70" cy="60" rx="34" ry="10"/><ellipse cx="88" cy="52" rx="20" ry="11"/></g><g class="cloud c2"><ellipse cx="280" cy="40" rx="26" ry="8"/></g></g>
+<rect y="206" width="400" height="66" fill="#7B8A8F"/>
+<path d="M0 238 H400" stroke="#fff" stroke-width="3" stroke-dasharray="22 14"/>
+<g transform="translate(250 112)"><rect width="120" height="94" fill="#F2EEE6"/><rect width="120" height="14" fill="#0B8791"/>
+<g fill="#7CC7D9">${Array.from({length:4},(_,r)=>Array.from({length:6},(_,c)=>`<rect x="${10+c*18}" y="${22+r*17}" width="10" height="10"/>`).join('')).join('')}</g></g>
+<g transform="translate(40 206)"><path d="M0 0 C 4 -30 2 -56 12 -80" stroke="#7A4B2A" stroke-width="5" fill="none"/><g fill="#1E8F5F"><path d="M12 -80 C 28 -88 44 -82 52 -70 C 38 -76 26 -76 12 -77Z"/><path d="M12 -80 C 0 -92 -16 -90 -26 -80 C -10 -84 0 -80 12 -77Z"/><path d="M12 -80 C 20 -98 36 -102 46 -100 C 32 -94 22 -88 14 -77Z"/></g></g>
+<path id="tko" d="M-20 200 L120 190 Q200 170 420 40" fill="none"/>
+<g><path d="M0 0 l-14 -4 v-3 l4 1 l2 -5 h3 l1 6 l12 2 c4 1 4 5 0 6 l-12 2 l-1 6 h-3 l-2 -5 l-4 1 v-3z" fill="#0D2A33"/>
+<animateMotion dur="6.5s" repeatCount="indefinite" rotate="auto"><mpath href="#tko"/></animateMotion></g>
+</svg>`
+};
+const sceneCSS = `<style>
+.scene .waves{animation:wv 6s linear infinite}
+.scene .cloud{animation:cl 22s ease-in-out infinite alternate}.scene .c2{animation-duration:30s}.scene .c3{animation-duration:16s}
+.scene .sunp{transform-box:fill-box;transform-origin:center;animation:pulse 5s ease-in-out infinite}
+.scene .sway{transform-origin:0 0;animation:sway 5s ease-in-out infinite alternate}
+.scene .bob{animation:bob 3.2s ease-in-out infinite}
+.scene .shimmer{animation:shim 2.6s ease-in-out infinite alternate}
+.scene .stars{animation:tw 2.4s ease-in-out infinite alternate}
+.scene .lasers{animation:lz 6s ease-in-out infinite alternate}
+.scene .birds{animation:cl 14s ease-in-out infinite alternate}
+.scene .lane{animation:lane 1s linear infinite}
+@keyframes wv{to{transform:translateX(-40px)}}@keyframes cl{to{transform:translateX(40px)}}
+@keyframes pulse{50%{transform:scale(1.08)}}@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-1deg)}}@keyframes shim{to{opacity:.15}}@keyframes tw{to{opacity:.35}}
+@keyframes lz{from{transform:rotate(-14deg)}to{transform:rotate(10deg)}}@keyframes lane{to{stroke-dashoffset:-22}}
+@media (prefers-reduced-motion: reduce){.scene *{animation:none!important}}
+</style>`;
+
+/* ---------- map ---------- */
+const P = { cun:[346,52], pdc:[306,134], zam:[250,190], tul:[228,218], bac:[52,520] };
+const ROUTE = 'M346 52 L306 134 L262 186 L228 218 L196 300 L160 390 L112 462 L52 520';
+const SEGS = [
+  {from:'cun',to:'pdc',p:'M346 52 L306 134'}, null,
+  {from:'pdc',p:'M306 134 L306 134'},
+  {p:'M306 134 L262 186 L228 218 L196 300 L160 390 L112 462 L52 520'},
+  {p:'M52 520 L52 520'},
+  {p:'M52 520 L112 462 L160 390 L196 300 L228 218'},
+  {p:'M228 218 L228 218'},
+  {p:'M228 218 L262 186 L306 134 L346 52'},
+  {p:'M346 52 L346 52'}
+];
+const STOP_PIN = ['pdc','cun','pdc','bac','bac','tul','tul','cun','cun'];
+const PIN_INFO = {cun:{n:'Cancún',stop:1},pdc:{n:'Playa',stop:0},tul:{n:'Tulum',stop:6},zam:{n:'Zamna',stop:6},bac:{n:'Bacalar',stop:4}};
+const LEGS = [['Cancún → Playa','~1 h'],['Playa → Bacalar','279 km · 3.5–4 h'],['Bacalar → Tulum','215 km · 2.5 h'],['Tulum → Cancún','1 h 45 – 2 h 15']];
+const LEG_OF = [0,0,0,1,1,2,2,3,3];
+
+function drawMap(){
+  const m = document.getElementById('map');
+  m.innerHTML = `
+  <defs><linearGradient id="seaG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--c-cancun)" stop-opacity=".18"/><stop offset="1" stop-color="var(--c-cancun)" stop-opacity=".32"/></linearGradient></defs>
+  <rect width="400" height="560" fill="var(--surface-2)"/>
+  <path d="M372 0 L360 28 L336 80 L306 128 L276 166 L240 214 L212 258 L204 300 L212 330 L196 362 L180 420 L176 470 L170 516 L140 540 L96 560 H400 V0Z" fill="url(#seaG)"/>
+  <path d="M372 0 L360 28 L336 80 L306 128 L276 166 L240 214 L212 258 L204 300 L212 330 L196 362 L180 420 L176 470 L170 516 L140 540 L96 560" fill="none" stroke="var(--c-cancun)" stroke-opacity=".5" stroke-width="1.5"/>
+  <ellipse cx="338" cy="178" rx="13" ry="30" transform="rotate(32 338 178)" fill="var(--surface)" stroke="var(--c-cancun)" stroke-opacity=".5"/>
+  <text x="352" y="216" font-size="13" fill="var(--muted)" font-family="Figtree,sans-serif">Cozumel</text>
+  <ellipse cx="50" cy="508" rx="6" ry="44" transform="rotate(32 50 508)" fill="var(--c-bacalar)" opacity=".35"/>
+  <text x="300" y="470" font-size="15" fill="var(--muted)" font-style="italic" font-family="Figtree,sans-serif" opacity=".8">${T('Caribbean Sea')}</text>
+  <path class="route-base" d="${ROUTE}"/>
+  <path class="route-live" id="routeLive" d=""/>
+  <g id="pins"></g>`;
+  const g = m.querySelector('#pins');
+  g.innerHTML = Object.entries(P).map(([k,[x,y]])=>{
+    const lab = PIN_INFO[k].n, left = k==='cun'||k==='pdc'||k==='tul'||k==='zam';
+    return `<g class="pin" data-pin="${k}" tabindex="0" role="button" aria-label="${F('Go to {x}',{x:lab})}">
+      <circle class="halo" cx="${x}" cy="${y}" r="0" fill="var(--coral)" opacity=".25"/>
+      <circle cx="${x}" cy="${y}" r="${k==='zam'?6:9}" fill="var(--surface)" stroke="var(--ink)" stroke-width="3"/>
+      <text x="${left? x-16 : x+16}" y="${y+6}" text-anchor="${left?'end':'start'}" font-size="${k==='zam'?15:20}" font-weight="700" fill="var(--ink)" font-family="Figtree,sans-serif">${lab}</text></g>`;
+  }).join('');
+  g.querySelectorAll('.pin').forEach(el=>{
+    const go = ()=>selectStop(PIN_INFO[el.dataset.pin].stop);
+    el.addEventListener('click',go); el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});
+  });
+}
+function updateMap(i){
+  const seg = SEGS[i]; const live = document.getElementById('routeLive');
+  live.setAttribute('d', seg && seg.p && seg.p.split('L').length>2 ? seg.p : '');
+  document.querySelectorAll('#pins .pin').forEach(p=>{
+    const on = p.dataset.pin===STOP_PIN[i] || (i===6 && p.dataset.pin==='zam');
+    const h = p.querySelector('.halo'); h.setAttribute('r', on? 20 : 0);
+    p.querySelector('circle:nth-of-type(2)').setAttribute('fill', on? 'var(--coral)':'var(--surface)');
+  });
+  document.getElementById('legs').innerHTML = LEGS.map((l,k)=>`<div class="leg${k===LEG_OF[i]?' on':''}"><span>${l[0]}</span><span>${l[1]}</span></div>`).join('');
+}
+
+/* ---------- rendering ---------- */
+const state = { stop:0, tab:0, sort:'rate' };
+try{ const s = JSON.parse(localStorage.getItem('rm-state')||'{}'); if(Number.isInteger(s.stop)&&s.stop>=0&&s.stop<STOPS.length){state.stop=s.stop;state.tab=s.tab||0} }catch(e){}
+const save = ()=>{ try{localStorage.setItem('rm-state',JSON.stringify({stop:state.stop,tab:state.tab}))}catch(e){} };
+
+function renderTimeline(){
+  const t = document.getElementById('timeline');
+  t.innerHTML = STOPS.map((s,i)=>`<button class="tl-item${i<state.stop?' past':''}" data-i="${i}" ${i===state.stop?'aria-current="step"':''} style="--dc:var(${s.color})">
+    <span class="tl-dot">${I[s.icon]}</span><span class="tl-date">${T(s.date)}</span><span class="tl-name">${T(s.short)}</span>${s.costs?`<span class="tl-cost">${s.costs.map(c=>c[0]).join(' · ')}</span>`:''}</button>`).join('');
+  t.querySelectorAll('.tl-item').forEach(b=>b.addEventListener('click',()=>selectStop(+b.dataset.i)));
+  const cur = t.querySelector('[aria-current]'); if(cur){ const r=cur.offsetLeft-t.clientWidth/2+cur.clientWidth/2; t.scrollTo({left:r,behavior:'smooth'}) }
+}
+
+function stars(r){ return `<span class="stars" aria-hidden="true"><i style="width:${(r/5*100).toFixed(0)}%"></i></span>`; }
+
+function block(b, town){
+  switch(b.t){
+  case 'facts': return `<dl class="facts">${b.rows.map(([k,v,cls])=>`<div class="fact ${cls||''}"><dt>${T(k)}</dt><dd>${v.startsWith('@')?STATUS(v):v.startsWith('<')?v:T(v)}</dd></div>`).join('')}</dl>`;
+  case 'callout': return `<div class="callout"><b>${T(b.title)}</b>${T(b.text)}</div>`;
+  case 'rules': return `<div class="rules">${b.items.map(r=>`<span>${T(r)}</span>`).join('')}</div>`;
+  case 'places': {
+    const items = [...b.items].sort((a,c)=> state.sort==='rate' ? c.r-a.r : a.d-c.d);
+    return `<div class="sortbar">${T('Sort')} <button data-sort="rate" aria-pressed="${state.sort==='rate'}">${T('Top rated')}</button><button data-sort="dist" aria-pressed="${state.sort==='dist'}">${T('Closest')}</button></div>
+    <div class="places">${items.map(p=>`<article class="place"><div><h4>${p.n}</h4><div class="tag">${T(p.tag)}</div></div>
+      <div class="rate">${stars(p.r)}<b class="mono">${p.r.toFixed(1)}</b><span class="note">${p.ta?'TA · ':''}${p.c}</span></div>
+      <div class="row"><span class="dist">${p.label?T(p.label):(p.about?'≈ ':'')+p.d.toFixed(1)+' km'}</span><a href="${gmap(p.n+', '+b.town)}" target="_blank" rel="noopener">${T('Map')} ${I.ext}</a></div></article>`).join('')}</div>
+    ${b.note?`<p class="note">${T(b.note)}</p>`:''}`;
+  }
+  case 'priced': return `<div class="priced">${b.items.map(p=>`<div class="pi"><div class="price ${/^free$/i.test(p.p)?'free':''}">${T(p.p)}</div><div><h4>${T(p.n)}${p.km?` <span class="dist">${p.km}</span>`:''}</h4><p>${T(p.d)}</p>${b.town?`<a class="maplink" href="${gmap((p.q||p.n)+', '+b.town)}" target="_blank" rel="noopener">${T('Open in Maps')} ${I.ext}</a>`:''}</div></div>`).join('')}</div>${b.note?`<p class="note">${T(b.note)}</p>`:''}`;
+  case 'options': return `<div class="options">${b.items.map(o=>`<div class="opt${o.rec?' rec':''}">${o.rec?`<span class="rb">${T('Recommended')}</span>`:''}<h4>${T(o.n)}</h4><div class="amt">${T(o.a)}</div><p>${T(o.d)}</p></div>`).join('')}</div>${b.note?`<p class="note">${T(b.note)}</p>`:''}`;
+  case 'flight': return `<div class="flight"><div><div class="ap">${b.from}<small>${T(b.fromN)}</small></div><div class="tm">${T(b.dep)}</div></div>
+      <div class="mid"><svg viewBox="0 0 90 24"><path d="M2 20 Q45 -6 88 20" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 4"/></svg>${I.plane.replace('<svg','<svg width="20" height="20"')}</div>
+      <div class="r"><div class="ap">${b.to}<small>${T(b.toN)}</small></div><div class="tm">${b.arr}</div></div></div>
+      <dl class="facts"><div class="fact"><dt>${T('Traveler')}</dt><dd>${T('Slaven, flying alone')}</dd></div>
+      <div class="fact"><dt>${T('Status')}</dt><dd><span class="status ok">${T('Booked')}</span></dd></div>
+      ${b.extra.map(([k,v])=>`<div class="fact hl"><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}
+      </dl>${b.note?`<div class="callout">${T(b.note)}</div>`:''}`;
+  case 'ticket': return `<div class="ticket"><div class="tmain"><div class="k">${T('Wed, Jan 6, 2027 · 18+')}</div><h4>${T('Black Coffee, Zamna’s 10th anniversary')}</h4><p>${T('General admission, Early Bird: $120 + 15% + $6')}</p></div>
+      <div class="tside"><small>${T('5 tickets')}</small><div class="n">$720</div><small class="mono">${T('$144 each')}</small></div></div>`;
+  }
+  return '';
+}
+
+function renderStop(animate){
+  const s = STOPS[state.stop];
+  if(state.tab>=s.tabs.length) state.tab=0;
+  const poster = document.getElementById('poster');
+  document.getElementById('sceneHost').innerHTML = sceneCSS + SCENES[s.scene];
+  document.getElementById('bigName').textContent = T(s.big);
+  document.getElementById('kick').textContent = T(s.kick);
+  document.getElementById('title').textContent = T(s.title);
+  document.getElementById('sub').textContent = T(s.sub);
+  document.getElementById('costs').innerHTML = (s.costs||[]).map(c=>`<span class="k-${c[2]}">${T(c[0])} · ${T(c[1])}</span>`).join('');
+  document.getElementById('stepPill').textContent = (state.stop+1)+' / '+STOPS.length;
+  document.getElementById('prevBtn').disabled = state.stop===0;
+  document.getElementById('nextBtn').disabled = state.stop===STOPS.length-1;
+  if(reduce){ poster.querySelectorAll('svg.scene').forEach(sv=>{try{sv.pauseAnimations()}catch(e){}}) }
+  if(animate){ poster.classList.remove('swap'); void poster.offsetWidth; poster.classList.add('swap') }
+  document.getElementById('details').style.setProperty('--sc', `var(${s.color})`);
+  renderTimeline(); updateMap(state.stop); renderTabs(); renderPanel(false);
+}
+function renderTabs(){
+  const s = STOPS[state.stop], t = document.getElementById('tabs');
+  t.innerHTML = s.tabs.map((tb,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="${i===state.tab}">${I[tb.icon]||''}${T(tb.name)}</button>`).join('');
+  t.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{state.tab=+b.dataset.i;save();renderTabs();renderPanel(true)}));
+}
+function renderPanel(animate){
+  const tb = STOPS[state.stop].tabs[state.tab], p = document.getElementById('panel');
+  p.innerHTML = tb.blocks.map(b=>block(b)).join('');
+  p.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{state.sort=b.dataset.sort;renderPanel(false)}));
+  p.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b)));
+  if(animate){ p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap') }
+}
+function copy(text, btn){
+  const done = ()=>{ const o=btn.innerHTML; btn.textContent=T('Copied'); setTimeout(()=>btn.innerHTML=o,1400) };
+  const fallback = ()=>{ const el=btn.previousElementSibling; if(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)} };
+  try{ navigator.clipboard.writeText(text).then(done,fallback) }catch(e){ fallback() }
+}
+function selectStop(i, tabName){
+  if(i<0||i>=STOPS.length) return;
+  const changed = i!==state.stop; state.stop=i;
+  state.tab = tabName ? Math.max(0, STOPS[i].tabs.findIndex(t=>t.name===tabName)) : (changed?0:state.tab);
+  save(); renderStop(changed);
+}
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+document.getElementById('prevBtn').addEventListener('click',()=>selectStop(state.stop-1));
+document.getElementById('nextBtn').addEventListener('click',()=>selectStop(state.stop+1));
+document.addEventListener('keydown',e=>{
+  if(document.getElementById('view-journey').hidden) return;
+  if(/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+  if(e.key==='ArrowRight') selectStop(state.stop+1);
+  if(e.key==='ArrowLeft') selectStop(state.stop-1);
+});
+(()=>{ let x0=null; const el=document.getElementById('poster');
+  el.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  el.addEventListener('touchend',e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>45) selectStop(state.stop+(dx<0?1:-1)); x0=null });
+})();
+
+/* ---------- views ---------- */
+const VIEWS = ['journey','plan','budget','tips'];
+function showView(v){
+  if(!VIEWS.includes(v)) v='journey';
+  VIEWS.forEach(n=>{ document.getElementById('view-'+n).hidden = n!==v; });
+  document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-selected', b.dataset.view===v));
+}
+const goView = v=>{ location.hash = v==='journey'?'':v; showView(v); scrollTo({top:0,behavior:'smooth'}) };
+document.querySelectorAll('.views button').forEach(b=>b.addEventListener('click',()=>goView(b.dataset.view)));
+document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>goView(b.dataset.goto)));
+addEventListener('hashchange',()=>showView(location.hash.slice(1)));
+
+/* ---------- to-do ---------- */
+const TODO = [
+  {id:'bc', n:'Buy 5 general-admission tickets for Black Coffee, Jan 6', d:'Early Bird $144 each. Tier 1 is cheapest and sells out first.', a:'$720', stop:6, tab:'Black Coffee'},
+  {id:'tr', n:'Book Slaven’s Jan 3 transfer, Cancún airport → Real del Sol', d:'Happy Shuttle, one way, taxes included. The pick for 1 passenger.', a:'$91', stop:1, tab:'Getting there'},
+  {id:'ht', n:'Book 2 rooms at a Cancún airport hotel for Jan 8–9', d:'Fairfield Inn & Suites recommended; reserve its free airport shuttle on WhatsApp.', a:'TBD', stop:8, tab:'Stay'}
+];
+const PAY = [
+  {id:'p1', n:'Pay the Playa house, Casa vacacional', d:'Full share, due Dec 19', a:'$575.62', due:[2026,11,19], stop:0, tab:'Stay'},
+  {id:'p2', n:'Pay Casa Maco, Bacalar', d:'Full share, due Dec 26', a:'$436.39', due:[2026,11,26], stop:4, tab:'Stay'},
+  {id:'fp', n:'Decide on Expedia flight protection', d:'Available until Dec 10, 2026, 6:59 PM ET. Not purchased.', a:'', due:[2026,11,10], stop:1, tab:'Flight'}
+];
+const ASK = [
+  {id:'fd', n:'Plan the open days', d:'Dec 29 – Jan 2 in Playa, Jan 5 in Bacalar (idea: lagoon boat tour past Canal de los Piratas) and Jan 7 in Tulum.', stop:4, tab:'Rentals'},
+  {id:'q1', n:'Can all 7 stay at Real del Sol?', d:'The Playa listing is for 6 guests. Ask Ismael.', stop:0, tab:'Stay'},
+  {id:'q2', n:'Private pool or community pools in Playa?', d:'The listing says both. Confirm with the host.', stop:0, tab:'Stay'},
+  {id:'q3', n:'Add the child’s age', d:'Decides car seat or booster, ferry child fares (up to 1.20 m) and the Los Rápidos rate (ages 2–10).', stop:3, tab:'Getting there'},
+  {id:'q4', n:'Tickets say UX Arena, Km 237?', d:'Some pages still list Km 200 on Highway 307.', stop:6, tab:'Black Coffee'}
+];
+let done = {}; try{ done = JSON.parse(localStorage.getItem('rm-done')||'{}') }catch(e){}
+function renderTodo(){
+  const list = (arr,host)=>{ document.getElementById(host).innerHTML = arr.map(t=>`<label class="task${done[t.id]?' done':''}"><input type="checkbox" id="chk-${t.id}" data-id="${t.id}" ${done[t.id]?'checked':''}>
+    <div><h4>${T(t.n)}</h4><p>${T(t.d)}</p>${t.due?dueTag(t.due):''}<button class="go" data-stop="${t.stop}" data-tab="${t.tab}">${T('See details →')}</button></div>${t.a?`<span class="amt">${T(t.a)}</span>`:'<span></span>'}</label>`).join('') };
+  list(TODO,'todoList'); list(PAY,'payList'); list(ASK,'askList');
+  const ACT = TODO.concat(PAY);
+  const n = ACT.filter(t=>done[t.id]).length;
+  document.getElementById('todoCount').textContent = F('{n} of {m} done',{n,m:ACT.length});
+  document.getElementById('todoBar').style.width = (n/ACT.length*100)+'%';
+  const left = ACT.length-n + ASK.filter(t=>!done[t.id]).length;
+  const bd = document.getElementById('todoBadge'); bd.textContent = left; bd.hidden = left===0;
+  document.querySelectorAll('.task input').forEach(c=>c.addEventListener('change',()=>{ done[c.dataset.id]=c.checked; try{localStorage.setItem('rm-done',JSON.stringify(done))}catch(e){} renderTodo(); renderBudget() }));
+  document.querySelectorAll('.task .go').forEach(b=>b.addEventListener('click',e=>{ e.preventDefault(); location.hash=''; showView('journey'); selectStop(+b.dataset.stop,b.dataset.tab); scrollTo({top:0,behavior:'smooth'}) }));
+}
+const BOOKED = [
+  {ic:'plane', n:'FLL → CUN · Sun, Jan 3', s:'10:25 AM → 12:25 PM · Slaven · $427.16 round trip, paid', ok:true},
+  {ic:'plane', n:'CUN → FLL · Sat, Jan 9', s:'3:05 PM → 4:53 PM · Slaven · same booking', ok:true},
+  {ic:'home', n:'Real del Sol, Playa del Carmen', s:'Dec 28 – Jan 4 · Airbnb, host Ismael · $575.62, due Dec 19'},
+  {ic:'wave', n:'Casa Maco, Bacalar', s:'Jan 4 – Jan 6 · Airbnb, host Karla · $436.39, due Dec 26'},
+  {ic:'stay', n:'La Veleta villa, Tulum', s:'Jan 6 – Jan 8 · Airbnb, host Delyza · $351.84', ok:true}
+];
+function daysTo(d){ return Math.round((new Date(...d)-now)/day) }
+function dueTag(d){ const n=daysTo(d); const cls = n<0?'todo':(n<=14?'todo':'ok'); const txt = n<0?T('Past due date'):n===0?T('Due today'):F('{n} days left',{n}); return `<span class="status ${cls}" style="margin-top:6px">${txt}</span>`; }
+
+/* ---------- day by day ---------- */
+const DAYS = [
+  {d:'Mon, Dec 28', n:'1', at:'Playa', p:'The crew checks in from 3:00 PM at Real del Sol', s:0},
+  {d:'Tue, Dec 29 – Sat, Jan 2', n:'2–6', at:'Playa', p:'Open days. Ideas: Punta Esmeralda for the little one, a Cozumel ferry day, 5th Ave dinners', s:0, free:true},
+  {d:'Sun, Jan 3', n:'7', at:'Playa', p:'Slaven flies FLL–CUN, 10:25 AM–12:25 PM, alone. Transfer not booked; at Real del Sol about 2:30–3:45 PM', s:1},
+  {d:'Mon, Jan 4', n:'8', at:'Bacalar', p:'Checkout by 1:00 PM, then drive about 3.5–4 hours south to Bacalar and check in at Casa Maco', s:3},
+  {d:'Tue, Jan 5', n:'9', at:'Bacalar', p:'Open day. Idea: lagoon boat tour past Canal de los Piratas', s:4, free:true},
+  {d:'Wed, Jan 6', n:'10', at:'Tulum', p:'Drive about 2.5 hours to Tulum for the 4:00 PM check-in. Black Coffee, doors 10:00 PM; one adult stays with the child', s:5},
+  {d:'Thu, Jan 7', n:'11', at:'Tulum', p:'Open day; likely a slow morning after the show', s:6, free:true},
+  {d:'Fri, Jan 8', n:'12', at:'Cancún', p:'Checkout by 11:00 AM. Drive to a Cancún airport hotel, about 1 h 45 min to 2 h 15 min via Highway 307', s:7},
+  {d:'Sat, Jan 9', n:'13', at:'Cancún', p:'Leave the hotel about 10:30–11:00 AM. Slaven flies CUN–FLL, 3:05–4:53 PM', s:8}
+];
+function renderDays(){
+  const el = document.getElementById('dayList');
+  el.innerHTML = DAYS.map(x=>`<li class="day${x.free?' free':''}" data-stop="${x.s}" tabindex="0" style="--dc:var(${STOPS[x.s].color})"><span class="day-rail"><i></i></span>
+    <div class="day-body"><div class="day-top"><b>${T(x.d)}</b><span>${F('Day {n}',{n:x.n})} · ${T(x.at)}</span>${x.free?`<span class="free-tag">${T('Open')}</span>`:''}</div><p>${T(x.p)}</p></div></li>`).join('');
+  el.querySelectorAll('.day').forEach(li=>{ const go=()=>{ location.hash=''; showView('journey'); selectStop(+li.dataset.stop); scrollTo({top:0,behavior:'smooth'}) };
+    li.addEventListener('click',go); li.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); go() } }); });
+}
+
+/* ---------- budget ---------- */
+const KINDS = { paid:{n:'Paid', c:'--good'}, due:{n:'Still due', c:'--warn'}, booked:{n:'Other booked', c:'--c-bacalar'}, est:{n:'Estimated add-ons', c:'--muted'} };
+const BUDGET = [
+  {n:'Flights FLL–CUN–FLL', s:'Round trip for Slaven', a:427.16, k:'paid', stop:8, tab:'Flight'},
+  {n:'Casa vacacional, Playa del Carmen', s:'Full share, due Dec 19', a:575.62, k:'due', stop:0, tab:'Stay'},
+  {n:'Casa Maco / Maco house Bacalar', s:'Full share, due Dec 26', a:436.39, k:'due', stop:4, tab:'Stay'},
+  {n:'Luxury Villa, Tulum', s:'Booked', a:351.84, k:'booked', stop:6, tab:'Stay'},
+  {n:'Black Coffee, general admission ×5', s:'Estimated, not booked', a:720, k:'est', stop:6, tab:'Black Coffee'},
+  {n:'Happy Shuttle, Jan 3', s:'Estimated, not booked', a:91, k:'est', stop:1, tab:'Getting there'},
+  {n:'Cancún airport hotel, Jan 8–9', s:'Price not retrieved yet', a:null, k:'tbd', stop:8, tab:'Stay'}
+];
+const money = v => '$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+let bFilter = null;
+function renderBudget(){
+  const sum = k => BUDGET.filter(b=>b.k===k && b.a).reduce((t,b)=>t+b.a,0);
+  const by = {paid:sum('paid'), due:sum('due'), booked:sum('booked'), est:sum('est')};
+  const booked = by.paid+by.due+by.booked, total = booked+by.est;
+  document.getElementById('bTotal').textContent = money(total);
+  document.getElementById('chipTotal').textContent = money(total);
+  document.getElementById('bStats').innerHTML = [['Booked total',booked],['Estimated add-ons',by.est],['Paid so far',by.paid],['Still due',by.due]].map(([k,v])=>`<div><small>${T(k)}</small><b>${money(v)}</b></div>`).join('');
+  const bar = document.getElementById('bBar');
+  bar.setAttribute('aria-label', T('Budget breakdown'));
+  bar.innerHTML = Object.keys(KINDS).map(k=>`<i data-k="${k}" class="${bFilter===k?'on':''}" style="background:var(${KINDS[k].c})"></i>`).join('');
+  bar.classList.toggle('dim', !!bFilter);
+  requestAnimationFrame(()=>bar.querySelectorAll('i').forEach(i=>i.style.width=(by[i.dataset.k]/total*100)+'%'));
+  const lg = document.getElementById('bLegend');
+  lg.innerHTML = Object.keys(KINDS).map(k=>`<button data-k="${k}" aria-pressed="${bFilter===k}" style="--kc:var(${KINDS[k].c})"><i></i>${T(KINDS[k].n)} <span>${money(by[k])}</span></button>`).join('');
+  lg.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ bFilter = bFilter===b.dataset.k?null:b.dataset.k; renderBudget() }));
+  document.getElementById('bFilterNote').textContent = bFilter ? '· '+T(KINDS[bFilter].n) : '';
+  const items = document.getElementById('bItems');
+  items.innerHTML = BUDGET.map(b=>{ const kc = b.k==='tbd'?'--line':KINDS[b.k].c; const lab = b.k==='tbd'?T('TBD'):T(KINDS[b.k].n);
+    return `<button class="bi${bFilter&&b.k!==bFilter?' hide':''}" data-stop="${b.stop}" data-tab="${b.tab}" style="--kc:var(${kc})"><span class="stripe"></span><div><h4>${T(b.n)}</h4><p>${T(b.s)}</p></div><div class="amt">${b.a?money(b.a):T('TBD')}<small>${lab}</small></div></button>` }).join('');
+  items.querySelectorAll('.bi').forEach(b=>b.addEventListener('click',()=>{ location.hash=''; showView('journey'); selectStop(+b.dataset.stop,b.dataset.tab); scrollTo({top:0,behavior:'smooth'}) }));
+  const next = PAY.filter(p=>p.a && !done[p.id]).sort((a,b)=>new Date(...a.due)-new Date(...b.due))[0];
+  const nx = document.getElementById('bNext');
+  if(next){ const n = Math.max(0,daysTo(next.due)); const pct = Math.max(4,Math.min(100,100-n/30*100));
+    nx.innerHTML = `<div class="ring" style="--pct:${pct}%"><b>${n}<small>${T('days')}</small></b></div><div><div class="eyebrow">${T('Next payment')}</div><h4>${T(next.n)} · <span class="mono">${next.a}</span></h4><p>${T(next.d)}</p></div>`;
+  } else nx.innerHTML = `<div><div class="eyebrow">${T('Next payment')}</div><h4>${T('All stay payments are marked paid')}</h4></div>`;
+}
+
+function renderBooked(){ document.getElementById('bookedList').innerHTML = BOOKED.map(b=>`<div class="bk"><span class="ic" style="color:var(--accent)">${I[b.ic]}</span><div><b>${T(b.n)}</b><span>${T(b.s)}</span></div>${b.ok?`<span class="status ok">${T('Booked')}</span>`:`<span class="status todo">${T('Payment due')}</span>`}</div>`).join(''); }
+
+/* ---------- tips ---------- */
+const TIPS = [
+  {ic:'people', c:'--c-fly', h:'The group', p:'6 adults and 1 child. The child’s age matters for car seats, boosters, ferry child fares (up to 1.20 m) and the Los Rápidos child rate (ages 2–10).'},
+  {ic:'seat', c:'--c-drive', h:'Car or booster seat', p:'Slaven’s Jan 3 transfer is for one adult, so no child seat then. For the crew’s rental car, confirm whether a car seat or booster is required.'},
+  {ic:'home', c:'--c-playa', h:'Playa house size', p:'The Real del Sol listing is for 6 guests; confirm with the host that all 7 can stay.'},
+  {ic:'sun', c:'--sun', h:'No sunscreen in Bacalar', p:'The town asks visitors to skip sunscreen in the lagoon, even biodegradable, because it harms the stromatolites. Use sun shirts, hats and shade.'},
+  {ic:'cash', c:'--good', h:'Carry cash', p:'Balnearios, cenotes and the event-bus balance are cash. Carry pesos in small notes. If you book USA Transfers, pay the driver in cash.'},
+  {ic:'kid', c:'--c-bacalar', h:'Little kids', p:'Punta Esmeralda’s shallow cenote and Bacalar’s town balneario (0.5–1.5 m deep) are the gentlest. Use life jackets at deep cenotes like Azul.'},
+  {ic:'clock', c:'--c-tulum', h:'Best times', p:'Go to lagoons and cenotes at opening, before the tour buses. Dry season gives the clearest water. Most Bacalar sites close by 6 PM.'},
+  {ic:'moon', c:'--c-cancun', h:'Jan 6 night', p:'Black Coffee is 18+, so 5 adults go and one adult stays with the child.'}
+];
+function renderTips(){ document.getElementById('tipList').innerHTML = TIPS.map(t=>`<div class="tip" style="--tc:var(${t.c})"><span class="ic">${I[t.ic]}</span><div><h4>${T(t.h)}</h4><p>${T(t.p)}</p></div></div>`).join(''); }
+
+const mxn=document.getElementById('mxn'), usd=document.getElementById('usd'), rate=document.getElementById('rate');
+const fx = ()=>parseFloat(rate.value)||18.5;
+const toUsd = ()=>{ usd.value = mxn.value===''?'':(parseFloat(mxn.value)/fx()).toFixed(2) };
+const toMxn = ()=>{ mxn.value = usd.value===''?'':(parseFloat(usd.value)*fx()).toFixed(0) };
+mxn.addEventListener('input',toUsd); usd.addEventListener('input',toMxn); rate.addEventListener('input',toUsd);
+const PRESETS=[['Tulum ruins',265],['Cenote Azul',25],['Los Rápidos adult',200],['Kayak 1 h',200],['Tu Tulum bus',475],['Gran Cenote',500],['Winjet web',272]];
+function renderPresets(){ document.getElementById('presets').innerHTML = PRESETS.map(([n,v])=>`<button data-v="${v}">${T(n)} · <span class="mono">${v}</span></button>`).join('');
+document.querySelectorAll('#presets button').forEach(b=>b.addEventListener('click',()=>{mxn.value=b.dataset.v;toUsd()})); }
+
+/* ---------- countdown ---------- */
+const day = 864e5, now = new Date(); now.setHours(0,0,0,0);
+const crew = Math.round((new Date(2026,11,28)-now)/day), sl = Math.round((new Date(2027,0,3)-now)/day);
+function renderCountdown(){
+  const el = document.getElementById('countdown');
+  if(crew>0) el.innerHTML = F('Crew lands in <b>{a}</b> days · Slaven in <b>{b}</b>',{a:crew,b:sl});
+  else if(sl>0) el.innerHTML = F('Crew is in Playa · Slaven lands in <b>{b}</b> days',{b:sl});
+  else if(new Date(2027,0,9)>=now) el.innerHTML = T('<b>On the trip</b> · enjoy');
+  else el.innerHTML = T('Trip complete');
+}
+(function(){
+  // jump to today's stop during the trip
+  const dates=[[2026,11,28],[2027,0,3],[2027,0,3],[2027,0,4],[2027,0,4],[2027,0,6],[2027,0,6],[2027,0,8],[2027,0,9]];
+  if(crew<=0 && !localStorage.getItem('rm-state')){ let k=0; dates.forEach((d,i)=>{ if(new Date(...d)<=now) k=i }); state.stop=k; }
+})();
+
+/* ---------- language ---------- */
+function applyStatic(){
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ if(el.dataset.en===undefined) el.dataset.en = el.innerHTML; el.innerHTML = T(el.dataset.en) });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el=>el.setAttribute('aria-label', T(el.dataset.i18nAria)));
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===LANG));
+  document.title = T('Riviera Maya Family Trip');
+}
+function renderAll(){ applyStatic(); drawMap(); renderStop(false); renderTodo(); renderDays(); renderBudget(); renderBooked(); renderTips(); renderPresets(); renderCountdown(); }
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{
+  if(b.dataset.lang===LANG) return; LANG=b.dataset.lang; try{localStorage.setItem('rm-lang',LANG)}catch(e){} renderAll();
+}));
+renderAll(); toUsd(); showView(location.hash.slice(1));
+})();
+</script>
+
+</body>
+</html>
