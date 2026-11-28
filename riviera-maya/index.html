@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Day-by-day guide to our Dec 28 – Jan 9 family trip through Playa del Carmen, Bacalar, Tulum and Cancún.">
+<meta name="description" content="Day-by-day guide to our Dec 28 – Jan 9 trip through Playa del Carmen, Bacalar, Tulum and Cancún.">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Riviera Maya Family Trip</title>
+<title>Riviera Maya Trip</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -304,6 +304,31 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bi .amt{font:500 17.5px var(--f-mono);text-align:right;white-space:nowrap}
 .bi .amt small{display:block;font:700 12.5px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--kc)}
 .bi.hide{display:none}
+.parks{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.pk{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:5px;transition:border-color .2s,box-shadow .2s,transform .2s;min-width:0}
+.pk:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.pk.on{border:2px solid var(--sc);background:color-mix(in srgb,var(--sc) 8%,var(--surface))}
+.pk-day{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pk h4{margin:0;font-family:var(--f-display);font-size:19px;line-height:1.15;letter-spacing:-.01em}
+.pk-price{font-size:19px}.pk-price s{color:var(--muted);font-size:14px;margin-left:4px}
+.pk-price small{display:block;font:600 12px var(--f-body);color:var(--muted)}
+.pk p{margin:0;font-size:14px;color:var(--muted)}.pk .pk-h{font-size:13px}
+.pk-fit{align-self:flex-start;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;margin-top:4px}
+.pk-fit.good{background:color-mix(in srgb,var(--good) 16%,var(--surface));color:var(--good)}
+.pk-fit.warn{background:color-mix(in srgb,var(--warn) 16%,var(--surface));color:var(--warn)}
+.calc{border-radius:16px;background:var(--surface-2);padding:14px 16px;display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.calc-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.calc-row input{width:22px;height:22px;accent-color:var(--accent)}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:20px;font-weight:700;line-height:1}
+.stepper b{min-width:22px;text-align:center;font-size:18px}
+.seg{display:flex;gap:4px;flex-wrap:wrap}
+.seg button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.calc-total{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:10px}
+.calc-total small{font-size:13px;color:var(--muted);font-weight:600}
+.calc-total .big{font-size:32px;letter-spacing:-.03em}
+.calc-total p{margin:0;font-size:13.5px;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 }
@@ -426,7 +451,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <script>
 window.ES_DICT = {
 /* static */
-"Riviera Maya Family Trip":"Viaje familiar a la Riviera Maya",
+"Riviera Maya Trip":"Viaje a la Riviera Maya",
 "Sections":"Secciones","Journey":"Ruta","To-do":"Pendientes","Tips":"Consejos",
 "Dec 28 – Jan 9":"28 dic – 9 ene","6 adults + 1 child":"6 adultos + 1 niño",
 "Trip timeline":"Línea del viaje","Previous stop":"Parada anterior","Next stop":"Siguiente parada",
@@ -713,6 +738,30 @@ window.ES_DICT = {
 "Jan 6 – Jan 8 · Airbnb, host Delyza · $351.84":"6 ene – 8 ene · Airbnb, anfitriona Delyza · $351.84",
 "10:25 AM → 12:25 PM · Slaven · $427.16 round trip, paid":"10:25 AM → 12:25 PM · Slaven · $427.16 viaje redondo, pagado",
 "3:05 PM → 4:53 PM · Slaven · same booking":"3:05 PM → 4:53 PM · Slaven · misma reservación",
+"Xcaret & Xplor":"Xcaret y Xplor","When it fits":"Cuándo encaja",
+"Thu, Jan 7 is the open day after Black Coffee, and Fri, Jan 8 you drive right past both parks on the way to Cancún. Xcaret and Xplor sit side by side on Highway 307 near Playa del Carmen, about 55 km (45–55 min) from La Veleta.":"El jue 7 ene es el día libre después de Black Coffee, y el vie 8 ene pasan justo frente a los dos parques camino a Cancún. Xcaret y Xplor están uno junto al otro en la carretera 307 cerca de Playa del Carmen, a unos 55 km (45–55 min) de La Veleta.",
+"$159 · $143":"$159 · $143","Xcaret Basic":"Xcaret Básico","Park entry and the México Espectacular show. Lunch, locker and snorkel gear cost extra. Regular price · online 7+ days ahead.":"Entrada al parque y el show México Espectacular. Comida, casillero y equipo de snorkel se pagan aparte. Precio normal · en línea con 7+ días de anticipación.",
+"$189 · $170":"$189 · $170","Xcaret Plus":"Xcaret Plus","Adds buffet lunch, locker and snorkel gear. Usually the better buy for adults.":"Agrega comida buffet, casillero y equipo de snorkel. Suele convenir más para adultos.",
+"Xcaret Night":"Xcaret Noche","Evening entry with the show.":"Entrada por la tarde-noche con el show.",
+"from $219.99":"desde $219.99","Xcaret Total":"Xcaret Total","Top tier with extra perks.":"La opción más completa, con beneficios extra.",
+"$159 · $143.10":"$159 · $143.10","Xplor":"Xplor","Day park, Mon–Sat 9 AM–5 PM: zip lines, amphibious vehicles, underground river swim and raft, buffet included. Minimum age 5.":"Parque de día, lun–sáb 9 AM–5 PM: tirolesas, vehículos anfibios, nado y balsa en ríos subterráneos, buffet incluido. Edad mínima 5 años.",
+"$139 · $125.10":"$139 · $125.10","Xplor Fuego":"Xplor Fuego","Night version with dinner. Mon, Tue, Wed, Fri and Sat, 5:30–11 PM; closed Thursdays and Sundays. Minimum age 5.":"Versión nocturna con cena. Lun, mar, mié, vie y sáb, 5:30–11 PM; cerrado jueves y domingos. Edad mínima 5 años.",
+"≈ $328":"≈ $328","Combo: Xcaret Plus + Xplor":"Combo: Xcaret Plus + Xplor","Two days with transport, on Expedia (listed down from $410). Prices vary by date.":"Dos días con transporte, en Expedia (rebajado de $410). El precio varía según la fecha.",
+"≈ $27 pp":"≈ $27 p/p","Park transport add-on":"Transporte del parque (extra)","Fixed pickup times. With the crew’s rental car, driving is simpler.":"Horarios fijos de recogida. Con el auto rentado del grupo es más sencillo manejar.",
+"Adult prices in USD from Xcaret’s 2026 price pages and recent guides. Children 5–11 pay about 25% less; under 5 enter Xcaret free with ID. Booking online at least 7 days ahead takes 10% off, so book by Dec 31 for Jan 7. Confirm on xcaret.com before buying.":"Precios por adulto en USD, de las páginas de precios 2026 de Xcaret y guías recientes. Niños de 5–11 pagan alrededor de 25% menos; menores de 5 entran gratis a Xcaret con identificación. Comprar en línea con al menos 7 días de anticipación da 10% de descuento, así que reserva antes del 31 dic para el 7 ene. Confirma en xcaret.com antes de comprar.",
+"Xcaret tickets":"Boletos Xcaret","Xplor tickets":"Boletos Xplor","Xplor Fuego tickets":"Boletos Xplor Fuego","Xplor FAQs":"Preguntas frecuentes de Xplor",
+"Thu, Jan 7":"Jue 7 ene","Fri, Jan 8":"Vie 8 ene","Jan 7 + Jan 8":"7 ene + 8 ene",
+"Xcaret at night":"Xcaret de noche","Park open 8:30 AM–10:30 PM":"Parque abierto de 8:30 AM a 10:30 PM","Evening entry and the México Espectacular show":"Entrada por la tarde-noche y el show México Espectacular","Easiest after the Black Coffee night":"Lo más fácil después de la noche de Black Coffee",
+"Xcaret Plus, full day":"Xcaret Plus, día completo","8:30 AM–10:30 PM":"8:30 AM–10:30 PM","Buffet lunch, locker, snorkel gear and the show":"Comida buffet, casillero, equipo de snorkel y el show","A long day after a late night":"Un día largo después de desvelarse",
+"Xplor, daytime":"Xplor, de día","Mon–Sat 9 AM–5 PM":"Lun–sáb 9 AM–5 PM","Zip lines, amphibious vehicles, underground rivers, buffet":"Tirolesas, vehículos anfibios, ríos subterráneos, buffet","Ages 5+ only":"Solo mayores de 5 años",
+"Xplor Fuego on the way to Cancún":"Xplor Fuego camino a Cancún","5:30–11 PM (closed Thursdays)":"5:30–11 PM (cerrado los jueves)","Night zip lines and activities, buffet dinner":"Tirolesas y actividades de noche, cena buffet","Fits the drive north; about 1 h to the airport hotel after":"Encaja con el viaje al norte; después, 1 h aprox. al hotel del aeropuerto",
+"Two days, transport included":"Dos días, transporte incluido","Both parks; Expedia listing, down from $410":"Los dos parques; anuncio en Expedia, rebajado de $410","Tight on Jan 8 with the 11 AM checkout":"Apretado el 8 ene con la salida a las 11 AM",
+"per adult":"por adulto","Adults":"Adultos","Fewer adults":"Menos adultos","More adults":"Más adultos","Child":"Niño","child":"niño","Age 5–11":"5–11 años","Under 5":"Menor de 5","Not coming":"No va",
+"Book online 7+ days ahead (−10%)":"Comprar en línea con 7+ días de anticipación (−10%)","Child price: check when booking":"Precio de niño: confirmar al reservar","Under 5 can’t join Xplor":"Menores de 5 no pueden entrar a Xplor",
+"Pick an Xcaret or Xplor option":"Elegir una opción de Xcaret o Xplor","Xcaret at night on Jan 7 or Xplor Fuego on the Jan 8 drive are the easiest fits. Book by Dec 31 for the 10% online price.":"Xcaret de noche el 7 ene o Xplor Fuego camino a Cancún el 8 ene son lo que mejor encaja. Reserva antes del 31 dic para el precio en línea con 10% de descuento.",
+"Open day; likely a slow morning after the show. Option: Xcaret at night (show included) or Xplor by day":"Día libre; seguramente una mañana tranquila después del evento. Opción: Xcaret de noche (con show) o Xplor de día",
+"Checkout by 11:00 AM. Drive to a Cancún airport hotel, about 1 h 45 min to 2 h 15 min via Highway 307. Option: stop for Xplor Fuego, 5:30–11 PM":"Salida antes de las 11:00 AM. Manejar a un hotel junto al aeropuerto de Cancún, de 1 h 45 min a 2 h 15 min por la carretera 307. Opción: parar en Xplor Fuego, 5:30–11 PM",
+"Xcaret or Xplor (optional)":"Xcaret o Xplor (opcional)","Not decided · about $714–$1,020 for 6 adults":"Sin decidir · aprox. $714–$1,020 para 6 adultos",
 "Los Rápidos adult":"Los Rápidos adulto","Kayak 1 h":"Kayak 1 h","Tu Tulum bus":"Autobús Tu Tulum","Winjet web":"Winjet web"
 };
 </script>
@@ -739,6 +788,7 @@ const I = {
   kid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v7M8 11h8M10 21l2-6 2 6"/></svg>',
   clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
   moon:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4a8.5 8.5 0 1 0 11.5 11.5z"/></svg>',
+  ticket:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z" transform="translate(0 2)"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>',
   copy:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
   ext:'<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>'
 };
@@ -909,6 +959,21 @@ const tulumTabs = [
       {p:'MXN 475', n:'Tu Tulum bus · Aldea Zama & La Veleta stop', d:'Pemex Kukulkán. Departs 10:30 PM, 11:30 PM, 12:30 AM and 1:30 AM. Early-bird price; pay 50% now and the rest in cash at boarding. Return 7:30–11 AM.'},
       {p:'MXN 550', n:'Tu Tulum bus from Playa (Chedraui lot)', d:'One departure at 10:30 PM, early bird. Returns only after the show ends, about 8–11 AM.'}
     ], note:'Some ticket pages still show the venue as Km 200 on Highway 307. Check that your tickets say UX Arena at Km 237.'}
+  ]},
+  { name:'Xcaret & Xplor', icon:'ticket', blocks:[
+    {t:'callout', title:'When it fits', text:'Thu, Jan 7 is the open day after Black Coffee, and Fri, Jan 8 you drive right past both parks on the way to Cancún. Xcaret and Xplor sit side by side on Highway 307 near Playa del Carmen, about 55 km (45–55 min) from La Veleta.'},
+    {t:'parks'},
+    {t:'priced', items:[
+      {p:'$159 · $143', n:'Xcaret Basic', d:'Park entry and the México Espectacular show. Lunch, locker and snorkel gear cost extra. Regular price · online 7+ days ahead.'},
+      {p:'$189 · $170', n:'Xcaret Plus', d:'Adds buffet lunch, locker and snorkel gear. Usually the better buy for adults.'},
+      {p:'$119', n:'Xcaret Night', d:'Evening entry with the show.'},
+      {p:'from $219.99', n:'Xcaret Total', d:'Top tier with extra perks.'},
+      {p:'$159 · $143.10', n:'Xplor', d:'Day park, Mon–Sat 9 AM–5 PM: zip lines, amphibious vehicles, underground river swim and raft, buffet included. Minimum age 5.'},
+      {p:'$139 · $125.10', n:'Xplor Fuego', d:'Night version with dinner. Mon, Tue, Wed, Fri and Sat, 5:30–11 PM; closed Thursdays and Sundays. Minimum age 5.'},
+      {p:'≈ $328', n:'Combo: Xcaret Plus + Xplor', d:'Two days with transport, on Expedia (listed down from $410). Prices vary by date.'},
+      {p:'≈ $27 pp', n:'Park transport add-on', d:'Fixed pickup times. With the crew’s rental car, driving is simpler.'}
+    ], note:'Adult prices in USD from Xcaret’s 2026 price pages and recent guides. Children 5–11 pay about 25% less; under 5 enter Xcaret free with ID. Booking online at least 7 days ahead takes 10% off, so book by Dec 31 for Jan 7. Confirm on xcaret.com before buying.'},
+    {t:'links', items:[['Xcaret tickets','https://www.xcaret.com/en/parks-and-tours/xcaret-admission/'],['Xplor tickets','https://www.xcaret.com/en/parks-and-tours/xplor-admission/'],['Xplor Fuego tickets','https://www.xcaret.com/en/parks-and-tours/xplor-fuego-admission/'],['Xplor FAQs','https://www.xcaret.com/en/faqs/xplor/']]}
   ]},
   { name:'Stay', icon:'stay', blocks:[
     {t:'facts', rows:[
@@ -1172,10 +1237,49 @@ function renderTimeline(){
 
 function stars(r){ return `<span class="stars" aria-hidden="true"><i style="width:${(r/5*100).toFixed(0)}%"></i></span>`; }
 
+const PARKS = [
+  {id:'xnight', day:'Thu, Jan 7', n:'Xcaret at night', p:119, on:null, kid:0.75, under5:true, h:'Park open 8:30 AM–10:30 PM', inc:'Evening entry and the México Espectacular show', fit:'Easiest after the Black Coffee night', tone:'good'},
+  {id:'xplus', day:'Thu, Jan 7', n:'Xcaret Plus, full day', p:189, on:170, kid:0.75, under5:true, h:'8:30 AM–10:30 PM', inc:'Buffet lunch, locker, snorkel gear and the show', fit:'A long day after a late night', tone:'warn'},
+  {id:'xplor', day:'Thu, Jan 7', n:'Xplor, daytime', p:159, on:143.10, kid:0.75, under5:false, h:'Mon–Sat 9 AM–5 PM', inc:'Zip lines, amphibious vehicles, underground rivers, buffet', fit:'Ages 5+ only', tone:'warn'},
+  {id:'fuego', day:'Fri, Jan 8', n:'Xplor Fuego on the way to Cancún', p:139, on:125.10, kid:0.75, under5:false, h:'5:30–11 PM (closed Thursdays)', inc:'Night zip lines and activities, buffet dinner', fit:'Fits the drive north; about 1 h to the airport hotel after', tone:'good'},
+  {id:'combo', day:'Jan 7 + Jan 8', n:'Combo: Xcaret Plus + Xplor', p:328, on:null, kid:null, under5:false, h:'Two days, transport included', inc:'Both parks; Expedia listing, down from $410', fit:'Tight on Jan 8 with the 11 AM checkout', tone:'warn'}
+];
+const park = { sel:'xnight', adults:6, child:'5-11', online:true };
+function parkTotal(){
+  const o = PARKS.find(x=>x.id===park.sel); const unit = park.online && o.on ? o.on : o.p;
+  let kid = 0, kidNote = '';
+  if(park.child==='5-11'){ if(o.kid){ kid = unit*o.kid } else { kidNote = T('Child price: check when booking') } }
+  else if(park.child==='u5'){ if(!o.under5) kidNote = T('Under 5 can’t join Xplor'); }
+  return { o, unit, kid, total: unit*park.adults + kid, kidNote };
+}
+function parksHTML(){
+  const r = parkTotal();
+  return `<div class="parks">${PARKS.map(o=>`<button class="pk${o.id===park.sel?' on':''}" data-pk="${o.id}" aria-pressed="${o.id===park.sel}">
+      <span class="pk-day">${T(o.day)}</span><h4>${T(o.n)}</h4>
+      <div class="pk-price mono">${o.on?`$${o.on.toFixed(2).replace(/\.00$/,'')} <s>$${o.p}</s>`:`$${o.p}`}<small>${T('per adult')}</small></div>
+      <p>${T(o.inc)}</p><p class="pk-h">${T(o.h)}</p><span class="pk-fit ${o.tone}">${T(o.fit)}</span></button>`).join('')}</div>
+    <div class="calc">
+      <div class="calc-row"><span>${T('Adults')}</span><div class="stepper"><button data-ad="-1" aria-label="${T('Fewer adults')}">−</button><b class="mono">${park.adults}</b><button data-ad="1" aria-label="${T('More adults')}">+</button></div></div>
+      <div class="calc-row"><span>${T('Child')}</span><div class="seg">${[['5-11','Age 5–11'],['u5','Under 5'],['none','Not coming']].map(([v,l])=>`<button data-ch="${v}" aria-pressed="${park.child===v}">${T(l)}</button>`).join('')}</div></div>
+      <label class="calc-row" for="pkOnline"><span>${T('Book online 7+ days ahead (−10%)')}</span><input type="checkbox" id="pkOnline" ${park.online?'checked':''} ${r.o.on?'':'disabled'}></label>
+      <div class="calc-total"><div><small>${T(r.o.n)}</small><div class="mono big">${money(r.total)}</div></div>
+        <p>${park.adults} × ${money(r.unit)}${r.kid?` + ${T('child')} ${money(r.kid)}`:''}${r.kidNote?` · ${r.kidNote}`:''}</p></div>
+    </div>`;
+}
+function bindParks(root){
+  const re = ()=>{ const el=root.querySelector('#parksHost'); el.innerHTML=parksHTML(); bindParks(root) };
+  root.querySelectorAll('[data-pk]').forEach(b=>b.addEventListener('click',()=>{ park.sel=b.dataset.pk; re() }));
+  root.querySelectorAll('[data-ad]').forEach(b=>b.addEventListener('click',()=>{ park.adults=Math.max(0,Math.min(6,park.adults+ +b.dataset.ad)); re() }));
+  root.querySelectorAll('[data-ch]').forEach(b=>b.addEventListener('click',()=>{ park.child=b.dataset.ch; re() }));
+  const c=root.querySelector('#pkOnline'); if(c) c.addEventListener('change',()=>{ park.online=c.checked; re() });
+}
+
 function block(b, town){
   switch(b.t){
   case 'facts': return `<dl class="facts">${b.rows.map(([k,v,cls])=>`<div class="fact ${cls||''}"><dt>${T(k)}</dt><dd>${v.startsWith('@')?STATUS(v):v.startsWith('<')?v:T(v)}</dd></div>`).join('')}</dl>`;
   case 'callout': return `<div class="callout"><b>${T(b.title)}</b>${T(b.text)}</div>`;
+  case 'parks': return `<div id="parksHost">${parksHTML()}</div>`;
+  case 'links': return `<div class="rules">${b.items.map(([l,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${T(l)} ${I.ext}</a>`).join('')}</div>`;
   case 'rules': return `<div class="rules">${b.items.map(r=>`<span>${T(r)}</span>`).join('')}</div>`;
   case 'places': {
     const items = [...b.items].sort((a,c)=> state.sort==='rate' ? c.r-a.r : a.d-c.d);
@@ -1228,6 +1332,7 @@ function renderPanel(animate){
   p.innerHTML = tb.blocks.map(b=>block(b)).join('');
   p.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{state.sort=b.dataset.sort;renderPanel(false)}));
   p.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b)));
+  if(p.querySelector('#parksHost')) bindParks(p);
   if(animate){ p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap') }
 }
 function copy(text, btn){
@@ -1280,6 +1385,7 @@ const PAY = [
   {id:'fp', n:'Decide on Expedia flight protection', d:'Available until Dec 10, 2026, 6:59 PM ET. Not purchased.', a:'', due:[2026,11,10], stop:1, tab:'Flight'}
 ];
 const ASK = [
+  {id:'xx', n:'Pick an Xcaret or Xplor option', d:'Xcaret at night on Jan 7 or Xplor Fuego on the Jan 8 drive are the easiest fits. Book by Dec 31 for the 10% online price.', due:[2026,11,31], stop:6, tab:'Xcaret & Xplor'},
   {id:'fd', n:'Plan the open days', d:'Dec 29 – Jan 2 in Playa, Jan 5 in Bacalar (idea: lagoon boat tour past Canal de los Piratas) and Jan 7 in Tulum.', stop:4, tab:'Rentals'},
   {id:'q1', n:'Can all 7 stay at Real del Sol?', d:'The Playa listing is for 6 guests. Ask Ismael.', stop:0, tab:'Stay'},
   {id:'q2', n:'Private pool or community pools in Playa?', d:'The listing says both. Confirm with the host.', stop:0, tab:'Stay'},
@@ -1318,8 +1424,8 @@ const DAYS = [
   {d:'Mon, Jan 4', n:'8', at:'Bacalar', p:'Checkout by 1:00 PM, then drive about 3.5–4 hours south to Bacalar and check in at Casa Maco', s:3},
   {d:'Tue, Jan 5', n:'9', at:'Bacalar', p:'Open day. Idea: lagoon boat tour past Canal de los Piratas', s:4, free:true},
   {d:'Wed, Jan 6', n:'10', at:'Tulum', p:'Drive about 2.5 hours to Tulum for the 4:00 PM check-in. Black Coffee, doors 10:00 PM; one adult stays with the child', s:5},
-  {d:'Thu, Jan 7', n:'11', at:'Tulum', p:'Open day; likely a slow morning after the show', s:6, free:true},
-  {d:'Fri, Jan 8', n:'12', at:'Cancún', p:'Checkout by 11:00 AM. Drive to a Cancún airport hotel, about 1 h 45 min to 2 h 15 min via Highway 307', s:7},
+  {d:'Thu, Jan 7', n:'11', at:'Tulum', p:'Open day; likely a slow morning after the show. Option: Xcaret at night (show included) or Xplor by day', s:6, free:true},
+  {d:'Fri, Jan 8', n:'12', at:'Cancún', p:'Checkout by 11:00 AM. Drive to a Cancún airport hotel, about 1 h 45 min to 2 h 15 min via Highway 307. Option: stop for Xplor Fuego, 5:30–11 PM', s:7},
   {d:'Sat, Jan 9', n:'13', at:'Cancún', p:'Leave the hotel about 10:30–11:00 AM. Slaven flies CUN–FLL, 3:05–4:53 PM', s:8}
 ];
 function renderDays(){
@@ -1339,7 +1445,8 @@ const BUDGET = [
   {n:'Luxury Villa, Tulum', s:'Booked', a:351.84, k:'booked', stop:6, tab:'Stay'},
   {n:'Black Coffee, general admission ×5', s:'Estimated, not booked', a:720, k:'est', stop:6, tab:'Black Coffee'},
   {n:'Happy Shuttle, Jan 3', s:'Estimated, not booked', a:91, k:'est', stop:1, tab:'Getting there'},
-  {n:'Cancún airport hotel, Jan 8–9', s:'Price not retrieved yet', a:null, k:'tbd', stop:8, tab:'Stay'}
+  {n:'Cancún airport hotel, Jan 8–9', s:'Price not retrieved yet', a:null, k:'tbd', stop:8, tab:'Stay'},
+  {n:'Xcaret or Xplor (optional)', s:'Not decided · about $714–$1,020 for 6 adults', a:null, k:'tbd', stop:6, tab:'Xcaret & Xplor'}
 ];
 const money = v => '$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
 let bFilter = null;
@@ -1416,7 +1523,7 @@ function applyStatic(){
   document.querySelectorAll('[data-i18n]').forEach(el=>{ if(el.dataset.en===undefined) el.dataset.en = el.innerHTML; el.innerHTML = T(el.dataset.en) });
   document.querySelectorAll('[data-i18n-aria]').forEach(el=>el.setAttribute('aria-label', T(el.dataset.i18nAria)));
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===LANG));
-  document.title = T('Riviera Maya Family Trip');
+  document.title = T('Riviera Maya Trip');
 }
 function renderAll(){ applyStatic(); drawMap(); renderStop(false); renderTodo(); renderDays(); renderBudget(); renderBooked(); renderTips(); renderPresets(); renderCountdown(); }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{
